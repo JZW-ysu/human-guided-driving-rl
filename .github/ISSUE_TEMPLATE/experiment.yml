@@ -1,0 +1,32 @@
+name: 阶段实验计划
+description: 记录后续研究问题、对照和验收条件
+title: "[实验] "
+body:
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 所属阶段
+      options: [Stage 01, Stage 02, Stage 03]
+    validations:
+      required: true
+  - type: textarea
+    id: hypothesis
+    attributes:
+      label: 研究问题与假设
+      description: 需要验证什么，为什么值得做？
+    validations:
+      required: true
+  - type: textarea
+    id: design
+    attributes:
+      label: 实验设计
+      description: 变化、数据版本、划分、种子、训练预算、对照组和评估协议。
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: 验收与交付
+      description: 指标、消融、失败案例、模型、结果和报告如何保存？
+    validations:
+      required: true

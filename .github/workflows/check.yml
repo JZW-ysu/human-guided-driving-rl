@@ -1,0 +1,22 @@
+name: Repository checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+      - name: Verify delivered files, syntax and baseline summaries
+        run: python scripts/verify_repository.py --tracked-only
+      - name: Verify asset restoration boundary cases
+        run: python -m unittest discover -s tests -v

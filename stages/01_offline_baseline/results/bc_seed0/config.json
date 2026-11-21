@@ -1,0 +1,23 @@
+{
+  "algorithm": "bc",
+  "bc_variant": "conditional VAE",
+  "seed": 0,
+  "steps": 105000,
+  "batch_size": 256,
+  "device": "cuda",
+  "threads": 1,
+  "train_rows": 75764,
+  "validation_rows": 15934,
+  "test_used_for_training": false,
+  "state_normalization": false,
+  "hidden_width": 256,
+  "hidden_layers": 2,
+  "training_reward": "unmodified public reward",
+  "checkpoint_policy": "final fixed-budget checkpoint; no test selection",
+  "split_seed": 42,
+  "torch": "2.5.1+cu121",
+  "python": "3.10.9",
+  "numpy": "1.23.5",
+  "gpu": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "upstream_commit": "9784f6d107994515cf2baca6a55c5999aaee8b7d"
+}

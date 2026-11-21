@@ -1,0 +1,15 @@
+{
+  "completed": true,
+  "steps": 105000,
+  "elapsed_seconds": 361.4409835999995,
+  "validation": {
+    "n": 15934,
+    "action_mae": 0.0006300125387497246,
+    "action_rmse": 0.000978588592261076,
+    "target_speed_mae_mps": 0.015750313468743116,
+    "target_speed_rmse_mps": 0.0244647148065269,
+    "action_min": 0.0001593319611856714,
+    "action_max": 0.9400932788848877,
+    "negative_action_fraction": 0.0
+  }
+}

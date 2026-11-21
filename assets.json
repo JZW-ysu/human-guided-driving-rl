@@ -1,0 +1,245 @@
+{
+  "repository": "JZW-ysu/human-guided-driving-rl",
+  "release": "stage-01-v0.1.0",
+  "archive_name": "stage-01-complete.zip",
+  "url": "https://github.com/JZW-ysu/human-guided-driving-rl/releases/download/stage-01-v0.1.0/stage-01-complete.zip",
+  "archive_bytes": 60759842,
+  "archive_sha256": "56cd9c7c07771983a5b96dd1e6bdadf4730c190b7cf9d63193d3c57035c2f9e8",
+  "scope": "All publicly provided driving data in pinned upstream repository; not the full official INTERACTION dataset.",
+  "files": [
+    {
+      "path": "stages/01_offline_baseline/data/buffer/action.npy",
+      "bytes": 866616,
+      "sha256": "46394865c731182e27f0429fc9539cb91d30b007829a26bd04f1f17486854ed7",
+      "archive_member": "INTERACTION_CQL_BC/data/buffer/action.npy"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/buffer/next_state.npy",
+      "bytes": 42458040,
+      "sha256": "e892031b1238fdebf23d22d39cd523ca42d11e1378420a40ad2dd6dcb7450639",
+      "archive_member": "INTERACTION_CQL_BC/data/buffer/next_state.npy"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/buffer/not_done.npy",
+      "bytes": 866616,
+      "sha256": "a95bde6cdcc19f805dc37fff02ee1e41eb99e473d4bc938d2fd1c95d74bdf125",
+      "archive_member": "INTERACTION_CQL_BC/data/buffer/not_done.npy"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/buffer/ptr.npy",
+      "bytes": 136,
+      "sha256": "867f503d3215fde7cde441e502ae50aa8666855541d12f7fe9611319a618b982",
+      "archive_member": "INTERACTION_CQL_BC/data/buffer/ptr.npy"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/buffer/reward.npy",
+      "bytes": 866616,
+      "sha256": "257420b7dbee8a0ba6e5850ccac8930ca2401aede9243ef14c5050c9d05ec2e8",
+      "archive_member": "INTERACTION_CQL_BC/data/buffer/reward.npy"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/buffer/state.npy",
+      "bytes": 42458040,
+      "sha256": "e4d4827552da09d8edf64dc91de34f4d789cc68829da4ad474ba27ac43688ee1",
+      "archive_member": "INTERACTION_CQL_BC/data/buffer/state.npy"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_CHN_Merging_ZS.osm",
+      "bytes": 47360,
+      "sha256": "a4705887d4ba4cd9027ec9695f1762fd8f20fb20f677593f9b0004b9f7d677f4",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_CHN_Merging_ZS.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_CHN_Roundabout_LN.osm",
+      "bytes": 116367,
+      "sha256": "5f2311445b38fc9198e507bb462b4261e555377fe591f3079214a3f22fe324cb",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_CHN_Roundabout_LN.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Intersection_EP0.osm",
+      "bytes": 91064,
+      "sha256": "9d58c0ff29dd85a8ace3c0a37cad578a321e98c2fcda21690404dfbee13cdc28",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Intersection_EP0.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Intersection_EP1.osm",
+      "bytes": 123704,
+      "sha256": "47ac6cad328c80cadde4d606c44b998c93f91cc4a3b5af612ca97d5576f11474",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Intersection_EP1.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Intersection_GL.osm",
+      "bytes": 129517,
+      "sha256": "96d9b096e70bab53f5b55e167dfcaaf6fdd9b68adb4ddb5c25cef38cbcf24db0",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Intersection_GL.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Intersection_MA.osm",
+      "bytes": 125477,
+      "sha256": "bca3bc89c6511fe326987c0b45415a34b2622d0a204757e88f15919bc0b20502",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Intersection_MA.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Roundabout_EP.osm",
+      "bytes": 113402,
+      "sha256": "64d9bbefd257ad073340b16b8e618bfe126f83b819bf3a0401a2105343e6a4de",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Roundabout_EP.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Roundabout_FT.osm",
+      "bytes": 127310,
+      "sha256": "b899bc133d429a6919c15aff41f7dc6e258aa4c487f8f82940d4eb82cac4e84b",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Roundabout_FT.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/maps/DR_USA_Roundabout_SR.osm",
+      "bytes": 67195,
+      "sha256": "8288235930d98a10e6abd0b63f189d5e929bc6a7ed3cb6b497f630b99eec09c4",
+      "archive_member": "INTERACTION_CQL_BC/data/maps/DR_USA_Roundabout_SR.osm"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/processed/splits.npz",
+      "bytes": 167091,
+      "sha256": "dbb86f0f8d309aa29367b7ae690da532ad8dc0c99f964e10a8f232355f89981e",
+      "archive_member": "INTERACTION_CQL_BC/data/processed/splits.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/tracks/DR_CHN_Merging_ZS/vehicle_tracks_000.csv",
+      "bytes": 7163748,
+      "sha256": "aba2f2828aa0b0076e3e3d64e4246e707935cec0940ff742bc95be9247e223f8",
+      "archive_member": "INTERACTION_CQL_BC/data/tracks/DR_CHN_Merging_ZS/vehicle_tracks_000.csv"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/tracks/DR_CHN_Merging_ZS_original/vehicle_tracks_000.csv",
+      "bytes": 7485184,
+      "sha256": "bee957ff558d731b34bc627ae4b6c561918854f9b9bf3a70cae773639b5eb0a4",
+      "archive_member": "INTERACTION_CQL_BC/data/tracks/DR_CHN_Merging_ZS_original/vehicle_tracks_000.csv"
+    },
+    {
+      "path": "stages/01_offline_baseline/data/tracks/DR_USA_Intersection_EP0/vehicle_tracks_000.csv",
+      "bytes": 896841,
+      "sha256": "b9e9cb74659bf7db44a6d92f14b90b523acfe66f91c6223097d1c4f6aa433107",
+      "archive_member": "INTERACTION_CQL_BC/data/tracks/DR_USA_Intersection_EP0/vehicle_tracks_000.csv"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/bc_seed0/checkpoint.pt",
+      "bytes": 1933986,
+      "sha256": "4fce272276091ed88c8aef254a65e1c69b0e44cbf72ccae23a5b6088d8e70694",
+      "archive_member": "INTERACTION_CQL_BC/results/bc_seed0/checkpoint.pt"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/bc_seed1/checkpoint.pt",
+      "bytes": 1933986,
+      "sha256": "ae07127fb07f647424d9b7fc3eef10806a84f1dff9a5bab4e48654292e6b3e98",
+      "archive_member": "INTERACTION_CQL_BC/results/bc_seed1/checkpoint.pt"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/bc_seed2/checkpoint.pt",
+      "bytes": 1933986,
+      "sha256": "8baae903587921a315b8720759812c93736bb7ee22228eb95685df1a4e01d75e",
+      "archive_member": "INTERACTION_CQL_BC/results/bc_seed2/checkpoint.pt"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/cql_seed0/checkpoint.pt",
+      "bytes": 3516386,
+      "sha256": "e92fd53f992f17bd60559f0d84ee3cb53bb3e9d7b43aa7cc9a110c02273b9fea",
+      "archive_member": "INTERACTION_CQL_BC/results/cql_seed0/checkpoint.pt"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/cql_seed1/checkpoint.pt",
+      "bytes": 3516386,
+      "sha256": "58f54acd7cb2a1abe6f1a180390346dc4558c93d1dbfcdbb580a812c4bfc7286",
+      "archive_member": "INTERACTION_CQL_BC/results/cql_seed1/checkpoint.pt"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/cql_seed2/checkpoint.pt",
+      "bytes": 3516386,
+      "sha256": "b82f31e10ead1101db193436a0bd26102e07d08daaeb155f67302f4c9fc46718",
+      "archive_member": "INTERACTION_CQL_BC/results/cql_seed2/checkpoint.pt"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/bc_seed0_predictions.npz",
+      "bytes": 84392,
+      "sha256": "a7835f8de95d07baf7789851f433827b9a3d5df86ff6176df0e66db8ebae65b3",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/bc_seed0_predictions.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/bc_seed0_traces.csv.gz",
+      "bytes": 1070607,
+      "sha256": "be24db44bbd3bad477a57b3f2d7408618e8b5c45ab1fe33733b185c5683435de",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/bc_seed0_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/bc_seed1_predictions.npz",
+      "bytes": 84981,
+      "sha256": "0bd0fcd0504532096a3c550dd7fddcb0009d30ba8eac05fdecb6b185ea69ad5f",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/bc_seed1_predictions.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/bc_seed1_traces.csv.gz",
+      "bytes": 904561,
+      "sha256": "2800ec883392828ee9b1582547725d043696d6805b1267e986f5494affa3ed3a",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/bc_seed1_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/bc_seed2_predictions.npz",
+      "bytes": 84574,
+      "sha256": "87bd62a6b42b1457617cd659fa74914b75540d005a28a32894f458ec6b843a07",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/bc_seed2_predictions.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/bc_seed2_traces.csv.gz",
+      "bytes": 1304189,
+      "sha256": "0b83346a770972c04a20a36ba96651e134929c6b7b7fd5510cceccfb3365efa1",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/bc_seed2_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/cql_seed0_predictions.npz",
+      "bytes": 85477,
+      "sha256": "f28f734ff7f63102defe428ce54a7d39294b370cdd7f68e03c3e5b0dabf4cfc9",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/cql_seed0_predictions.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/cql_seed0_traces.csv.gz",
+      "bytes": 671848,
+      "sha256": "dadee61c8e94bd2a2c8bf1d06311da0936afaf513068072c0e4ee2e73bcfeacc",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/cql_seed0_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/cql_seed1_predictions.npz",
+      "bytes": 85530,
+      "sha256": "bb484931d7517d67a6204ebf9d9f872d140f312371053639a3125ab2ab5f8b8b",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/cql_seed1_predictions.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/cql_seed1_traces.csv.gz",
+      "bytes": 797080,
+      "sha256": "2239e2b5f309629a7c019977fb55469f7bae373fcf96563b9189e3281e31b6ff",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/cql_seed1_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/cql_seed2_predictions.npz",
+      "bytes": 85434,
+      "sha256": "e454744e8aa06bcbb53ffd66495381538b09fc9c4889b3808520e9a53ffc8437",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/cql_seed2_predictions.npz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/cql_seed2_traces.csv.gz",
+      "bytes": 832690,
+      "sha256": "a455c62690c4858d1aea932f7d1338ce321815f1ebebc4cc75c1326b6c47c37e",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/cql_seed2_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/current_speed_traces.csv.gz",
+      "bytes": 622976,
+      "sha256": "d65812ea8b7475c21e98ff63759dbcc79ee913d2afd81ac975b438a44d57383d",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/current_speed_traces.csv.gz"
+    },
+    {
+      "path": "stages/01_offline_baseline/results/evaluation_test/recorded_target_speed_traces.csv.gz",
+      "bytes": 1859454,
+      "sha256": "7ad18a5189b5127b83233d36f0ba273a9273e8611e92ede11c34fdb5bddc5d1f",
+      "archive_member": "INTERACTION_CQL_BC/results/evaluation_test/recorded_target_speed_traces.csv.gz"
+    }
+  ]
+}

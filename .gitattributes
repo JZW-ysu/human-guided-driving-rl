@@ -1,0 +1,10 @@
+# Preserve delivered bytes on every platform, including baseline CSV logs.
+* -text
+*.py diff
+*.md diff
+*.json diff
+*.csv diff
+*.yml diff
+*.toml diff
+*.docx binary
+*.png binary

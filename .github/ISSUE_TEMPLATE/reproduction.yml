@@ -1,0 +1,30 @@
+name: 运行或复现问题
+description: 报告安装、数据校验、网页或评估问题
+title: "[复现] "
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 标签或提交
+      placeholder: stage-01-v0.1.0
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: 运行环境
+      description: 操作系统、Python、PyTorch、CPU/GPU。
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 复现步骤和实际结果
+      description: 命令、预期行为、报错；不要贴密码或令牌。
+    validations:
+      required: true
+  - type: textarea
+    id: check
+    attributes:
+      label: 完整性检查结果
+      description: 是否恢复 Release 资产，verify_repository.py 或 run.py check 的结果。

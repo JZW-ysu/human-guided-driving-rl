@@ -1,0 +1,40 @@
+# Local Python environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+
+# Local working documents
+*.docx
+local_notes/
+stages/01_offline_baseline/report/
+
+# Release assets; restored by scripts/restore_assets.py
+*.zip
+*.rar
+*.pt
+*.pth
+*.npy
+*.npz
+*.csv.gz
+stages/01_offline_baseline/data/tracks/
+stages/01_offline_baseline/data/maps/
+
+# Baseline experiments are intentionally versioned. New experiments are local.
+stages/*/results/*
+!stages/01_offline_baseline/results/bc_seed0/
+!stages/01_offline_baseline/results/bc_seed1/
+!stages/01_offline_baseline/results/bc_seed2/
+!stages/01_offline_baseline/results/cql_seed0/
+!stages/01_offline_baseline/results/cql_seed1/
+!stages/01_offline_baseline/results/cql_seed2/
+!stages/01_offline_baseline/results/evaluation_test/
+stages/01_offline_baseline/results/*/checkpoints/
+stages/01_offline_baseline/results/*/evaluations/

@@ -1,0 +1,6 @@
+# Python 3.10; the prepared local runtime already has these packages.
+numpy==1.23.5
+pandas==1.5.3
+torch==2.5.1
+streamlit==1.41.1
+plotly==5.24.1

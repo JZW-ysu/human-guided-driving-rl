@@ -1,0 +1,165 @@
+{
+  "split": "test",
+  "vehicles": 103,
+  "transitions": 16613,
+  "evaluation_protocol": "Python replay v1; no online training; final fixed-budget checkpoints (steps in summary.csv)",
+  "simulation_not_original_isim": true,
+  "results": {
+    "bc": {
+      "runs": 3,
+      "target_speed_mae_mps": {
+        "mean": 0.015524738895085951,
+        "std": 0.0026721679977794316
+      },
+      "target_speed_rmse_mps": {
+        "mean": 0.02244485755606244,
+        "std": 0.002481194856769191
+      },
+      "success_rate": {
+        "mean": 0.25889967637540456,
+        "std": 0.10650150596701834
+      },
+      "collision_rate": {
+        "mean": 0.43042071197410997,
+        "std": 0.1303769390193119
+      },
+      "timeout_rate": {
+        "mean": 0.31067961165048547,
+        "std": 0.025686905932665947
+      },
+      "mean_return": {
+        "mean": -10.444179988018625,
+        "std": 20.035757961915795
+      },
+      "mean_speed_mps": {
+        "mean": 11.530878958929819,
+        "std": 0.23383369521880018
+      },
+      "mean_ade_m": {
+        "mean": 2.2263116343157505,
+        "std": 0.4693028320414915
+      },
+      "mean_abs_acc_mps2": {
+        "mean": 0.292850389775882,
+        "std": 0.17242699983204804
+      }
+    },
+    "cql": {
+      "runs": 3,
+      "target_speed_mae_mps": {
+        "mean": 0.5727459055682024,
+        "std": 0.049689841615766915
+      },
+      "target_speed_rmse_mps": {
+        "mean": 0.7288852396110693,
+        "std": 0.05048341060717861
+      },
+      "success_rate": {
+        "mean": 0.042071197411003236,
+        "std": 0.04789206662442959
+      },
+      "collision_rate": {
+        "mean": 0.7281553398058253,
+        "std": 0.06063104852813976
+      },
+      "timeout_rate": {
+        "mean": 0.22977346278317154,
+        "std": 0.014830342054873278
+      },
+      "mean_return": {
+        "mean": -58.59036749867254,
+        "std": 11.222300947661129
+      },
+      "mean_speed_mps": {
+        "mean": 8.877026086476336,
+        "std": 1.3277905283461595
+      },
+      "mean_ade_m": {
+        "mean": 7.024006431761669,
+        "std": 1.6363899395795052
+      },
+      "mean_abs_acc_mps2": {
+        "mean": 1.4908207887661389,
+        "std": 0.30157365814781695
+      }
+    },
+    "current_speed": {
+      "runs": 1,
+      "target_speed_mae_mps": {
+        "mean": 0.03977114101871848,
+        "std": 0.0
+      },
+      "target_speed_rmse_mps": {
+        "mean": 0.05519331316463649,
+        "std": 0.0
+      },
+      "success_rate": {
+        "mean": 0.27184466019417475,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.46601941747572817,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 0.2621359223300971,
+        "std": 0.0
+      },
+      "mean_return": {
+        "mean": -13.91909990607629,
+        "std": 0.0
+      },
+      "mean_speed_mps": {
+        "mean": 12.039276758304487,
+        "std": 0.0
+      },
+      "mean_ade_m": {
+        "mean": 2.3184790086228224,
+        "std": 0.0
+      },
+      "mean_abs_acc_mps2": {
+        "mean": 2.9103193183624905e-15,
+        "std": 0.0
+      }
+    },
+    "recorded_target_speed": {
+      "runs": 1,
+      "target_speed_mae_mps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "target_speed_rmse_mps": {
+        "mean": 0.0,
+        "std": 0.0
+      },
+      "success_rate": {
+        "mean": 0.7766990291262136,
+        "std": 0.0
+      },
+      "collision_rate": {
+        "mean": 0.009708737864077669,
+        "std": 0.0
+      },
+      "timeout_rate": {
+        "mean": 0.21359223300970873,
+        "std": 0.0
+      },
+      "mean_return": {
+        "mean": 62.9200974958454,
+        "std": 0.0
+      },
+      "mean_speed_mps": {
+        "mean": 10.889866614699743,
+        "std": 0.0
+      },
+      "mean_ade_m": {
+        "mean": 0.7680548285494531,
+        "std": 0.0
+      },
+      "mean_abs_acc_mps2": {
+        "mean": 0.29631790603589697,
+        "std": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "transitions": 108311,
+  "vehicles": 684,
+  "raw_track_rows": 108995,
+  "state_dim": 49,
+  "action_dim": 1,
+  "sample_interval_seconds": 0.1,
+  "feature_reconstruction_max_abs_error": 1.2523315717771766e-13,
+  "all_features_checked": true,
+  "action_reconstruction_max_abs_error": 1.1102230246251565e-16,
+  "transition_continuity_max_abs_error": 0.0,
+  "reward_equals_half_action_max_abs_error": 0.0,
+  "reward_min": 0.0,
+  "reward_max": 0.49797853166577377,
+  "negative_reward_rows": 0,
+  "speed_mean_mps": 7.957903146740935,
+  "speed_max_mps": 24.898926583288688,
+  "episode_length_percentiles": [
+    16.0,
+    77.75,
+    129.0,
+    194.25,
+    581.0
+  ],
+  "split_seed": 42,
+  "split_method": "random vehicle split 478/103/103; shared recorded scene",
+  "splits": {
+    "train": {
+      "vehicles": 478,
+      "transitions": 75764
+    },
+    "validation": {
+      "vehicles": 103,
+      "transitions": 15934
+    },
+    "test": {
+      "vehicles": 103,
+      "transitions": 16613
+    }
+  },
+  "files": {
+    "data/buffer/state.npy": "e4d4827552da09d8edf64dc91de34f4d789cc68829da4ad474ba27ac43688ee1",
+    "data/buffer/action.npy": "46394865c731182e27f0429fc9539cb91d30b007829a26bd04f1f17486854ed7",
+    "data/buffer/next_state.npy": "e892031b1238fdebf23d22d39cd523ca42d11e1378420a40ad2dd6dcb7450639",
+    "data/buffer/reward.npy": "257420b7dbee8a0ba6e5850ccac8930ca2401aede9243ef14c5050c9d05ec2e8",
+    "data/buffer/not_done.npy": "a95bde6cdcc19f805dc37fff02ee1e41eb99e473d4bc938d2fd1c95d74bdf125"
+  }
+}
