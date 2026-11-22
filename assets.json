@@ -3,8 +3,8 @@
   "release": "stage-01-v0.1.0",
   "archive_name": "stage-01-complete.zip",
   "url": "https://github.com/JZW-ysu/human-guided-driving-rl/releases/download/stage-01-v0.1.0/stage-01-complete.zip",
-  "archive_bytes": 60759842,
-  "archive_sha256": "56cd9c7c07771983a5b96dd1e6bdadf4730c190b7cf9d63193d3c57035c2f9e8",
+  "archive_bytes": 60760412,
+  "archive_sha256": "c42b36de8786021ad0e8ded832f4c4b2024950b47098217c44740429f124ee7f",
   "scope": "All publicly provided driving data in pinned upstream repository; not the full official INTERACTION dataset.",
   "files": [
     {

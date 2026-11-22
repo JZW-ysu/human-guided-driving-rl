@@ -33,28 +33,34 @@ def get_replay(items,vehicle_id,versions):
 def pause():
     st.session_state.playing=False
     st.session_state.last_tick=time.monotonic()
+    st.session_state.seek_generation=st.session_state.get('seek_generation',0)+1
 
 
-def seek():
+def seek(slider_key):
+    # Ignore callbacks from a prior playing/paused state, including those that
+    # arrive after the final frame has already been reached.
+    current_key=f"replay_slider_{st.session_state.get('seek_generation',0)}"
+    if st.session_state.get('playing',False) or slider_key!=current_key:
+        return
+    target=int(st.session_state[slider_key])
     pause()
-    st.session_state.frame=int(st.session_state.replay_slider)
+    st.session_state.frame=target
 
 
 def change_frame(delta):
     pause()
     st.session_state.frame=max(0,min(st.session_state.replay_end,st.session_state.frame+delta))
-    st.session_state.replay_slider=st.session_state.frame
 
 
 def restart():
     pause()
     st.session_state.frame=0
-    st.session_state.replay_slider=0
 
 
 def toggle_play():
     st.session_state.playing=not st.session_state.get('playing',False)
     st.session_state.last_tick=time.monotonic()
+    st.session_state.seek_generation=st.session_state.get('seek_generation',0)+1
 
 
 with st.sidebar:
@@ -206,7 +212,7 @@ def replay_page():
     identity=(tuple(e.key for _,e in items),vehicle,versions)
     if st.session_state.get('replay_identity')!=identity:
         st.session_state.replay_identity=identity
-        st.session_state.frame=0;st.session_state.replay_slider=0;pause()
+        st.session_state.frame=0;pause()
     st.session_state.replay_end=replay['end_step']
     if not st.session_state.get('playing',False):st.session_state.last_tick=time.monotonic()
 
@@ -227,8 +233,10 @@ def replay_page():
                 # Stop this fragment's timer. All selection and collision state is retained.
                 st.rerun()
         frame=st.session_state.frame
-        if not st.session_state.get('playing',False):
-            st.session_state.replay_slider=frame
+        # Keep a visible time axis; each playback/pause transition gets a new
+        # key so delayed widget events cannot overwrite the authoritative frame.
+        slider_key=f"replay_slider_{st.session_state.get('seek_generation',0)}"
+        st.session_state[slider_key]=frame
         _,collision,ended=playback_position(frame,0,replay['end_step'],replay['collision_step'])
         if collision:
             hit=[m for m in replay['models'] if m['collision_step']==frame]
@@ -244,10 +252,11 @@ def replay_page():
         if controls[2].button('下一帧',disabled=ended,on_click=change_frame,args=(1,),key='next_button'):st.rerun()
         if controls[3].button('从头回放',on_click=restart,key='restart_button'):st.rerun()
         controls[4].write(f'**{frame/10:.1f} / {replay["end_step"]/10:.1f} 秒** · 第 {frame} 帧 · '+('碰撞暂停' if collision else '播放中' if st.session_state.get('playing') else '已暂停'))
-        if st.session_state.get('playing',False):
-            st.progress(frame/max(1,replay['end_step']),text='播放进度 · 点击“暂停”后可拖动时间轴')
-        else:
-            st.slider('回放时间轴（帧；每帧 0.1 秒）',0,max(1,replay['end_step']),key='replay_slider',on_change=seek)
+        st.slider('回放时间轴（帧；每帧 0.1 秒）',0,max(1,replay['end_step']),
+                  key=slider_key,on_change=seek,args=(slider_key,),
+                  disabled=st.session_state.get('playing',False))
+        st.caption(f'轨迹时长 {replay["end_step"]/10:.1f} 秒 · 播放速度 {rate:g}× · '
+                   f'连续播放约需 {replay["end_step"]/10/rate:.1f} 秒；暂停后可拖动时间轴。')
         left,right=st.columns([3,1])
         with left,st.container(border=True):
             st.subheader('轨迹与周围交通')

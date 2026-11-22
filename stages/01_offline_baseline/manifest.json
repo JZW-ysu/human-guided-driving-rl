@@ -41,8 +41,8 @@
     },
     {
       "path": "dashboard.py",
-      "bytes": 15844,
-      "sha256": "cc08ad2aa6270688e986c970010cea4a29b83e1d31b3619e6d3bb3625d533421"
+      "bytes": 16509,
+      "sha256": "7b75ff63b9cf19e5f13f5cb87c92dcae2e02199f5b8b3b8d97af1456014b7cbd"
     },
     {
       "path": "data/buffer/action.npy",
@@ -151,8 +151,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 3139,
-      "sha256": "8a9a5254f7923117ce6672ccb346cdb8521896419b49bb5f2d8038c99db66f51"
+      "bytes": 3417,
+      "sha256": "1ca8d0fbdd4225a8eeedbaa9a140605578c07d7faf3f2d4c3c6824422e3ed1be"
     },
     {
       "path": "requirements.txt",
@@ -519,5 +519,22 @@
       "bytes": 1535,
       "sha256": "975c72f29e8ec312fd5b6637ee36711601e04e3b41b0dbc6dbe3a0ee4a0309de"
     }
-  ]
+  ],
+  "replay_fix": {
+    "date": "2026-11-22",
+    "normal_end": {
+      "run": "bc_seed2",
+      "vehicle_id": 617,
+      "frame": 328,
+      "seconds": 32.8
+    },
+    "collision_pause": {
+      "run": "bc_seed2",
+      "vehicle_id": 60,
+      "frame": 49,
+      "seconds": 4.9
+    },
+    "replay_regression_tests_passed": 3,
+    "training_or_evaluation_rerun": false
+  }
 }
