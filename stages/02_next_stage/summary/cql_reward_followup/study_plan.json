@@ -1,0 +1,79 @@
+{
+  "steps": 30000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "workers": 6,
+  "jobs": [
+    [
+      "scaled_mse",
+      0
+    ],
+    [
+      "raw_mse",
+      0
+    ],
+    [
+      "raw_likelihood",
+      0
+    ],
+    [
+      "raw_likelihood_safety",
+      0
+    ],
+    [
+      "scaled_mse",
+      1
+    ],
+    [
+      "raw_mse",
+      1
+    ],
+    [
+      "raw_likelihood",
+      1
+    ],
+    [
+      "raw_likelihood_safety",
+      1
+    ],
+    [
+      "scaled_mse",
+      2
+    ],
+    [
+      "raw_mse",
+      2
+    ],
+    [
+      "raw_likelihood",
+      2
+    ],
+    [
+      "raw_likelihood_safety",
+      2
+    ]
+  ],
+  "action": "direct acceleration in [-4,4] m/s^2",
+  "training_samples": 75764,
+  "variants": [
+    "scaled_mse",
+    "raw_mse",
+    "raw_likelihood",
+    "raw_likelihood_safety"
+  ],
+  "shared_fixes": [
+    "stable tanh log density",
+    "preserve training RNG during validation"
+  ],
+  "contrasts": [
+    "raw_mse minus scaled_mse: remove Q normalization",
+    "raw_likelihood minus raw_mse: constrain full action distribution",
+    "raw_likelihood_safety minus raw_likelihood: bounded risk/comfort reward"
+  ],
+  "validation": "103 fixed vehicles every 10000 steps; rank success, -collision, -ADE",
+  "test": "103 held-out vehicles, only after all planned training finishes; all variants retained",
+  "source_hashes_frozen": true
+}

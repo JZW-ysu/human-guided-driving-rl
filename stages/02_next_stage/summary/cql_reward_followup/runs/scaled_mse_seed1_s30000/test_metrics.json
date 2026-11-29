@@ -1,0 +1,22 @@
+{
+  "episodes": 103,
+  "success_count": 47,
+  "collision_count": 48,
+  "timeout_count": 8,
+  "success_rate": 0.4563106796116505,
+  "collision_rate": 0.46601941747572817,
+  "timeout_rate": 0.07766990291262135,
+  "mean_return": -4.480378754062005,
+  "mean_speed_mps": 11.951764187540444,
+  "mean_ade_m": 2.0264581877054133,
+  "mean_fde_m": 5.502194062334785,
+  "mean_abs_acc_mps2": 0.2789559646315673,
+  "initially_overlapping_episodes": 0,
+  "mean_abs_jerk_mps3": 0.1352201213595342,
+  "speed_tracking_mae_mps": 0.9404998772936602,
+  "open_loop_action_mae": 0.010208928026258945,
+  "open_loop_next_speed_mae_mps": 0.004083571210503578,
+  "checkpoint_sha256": "e87e092483004a61cf1fa51a1e2f821fdb2723448b43463a220d101c0a1930c4",
+  "training_steps": 30000,
+  "split": "test"
+}

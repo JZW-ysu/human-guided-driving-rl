@@ -1,6 +1,6 @@
 {
-  "version": "stage-01-v0.1.0",
-  "scope": "Current release snapshot; this manifest excludes itself. Update intentionally when changing tracked files.",
+  "version": "stage-02-cql-reward-study-2026-11-29",
+  "scope": "Tracked research snapshot; Stage 1 release assets remain unchanged. Manifest excludes itself.",
   "tracked_files": [
     {
       "path": ".gitattributes",
@@ -34,8 +34,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "bytes": 1178,
-      "sha256": "10dc81b72f72351d8e4315b3df7983ed8d35cd8af39a017d91831c394ad1eb06"
+      "bytes": 1856,
+      "sha256": "fc5c4e2e932771fad4782cb51527b2b9ed8407861a2531c4528eb17277abd409"
     },
     {
       "path": "CONTRIBUTING.md",
@@ -44,8 +44,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6413,
-      "sha256": "f221f069b629075a16e3a450cf1030f083c1c0bff4cf505c9ed6b95c10449810"
+      "bytes": 6514,
+      "sha256": "3a8102240bed2e1dba3c1f376dbf2df614faeb5cf9f48b2b1e0b31b8190e6b43"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -84,8 +84,8 @@
     },
     {
       "path": "docs/ROADMAP.md",
-      "bytes": 1638,
-      "sha256": "f8a04ae7f35a74dfa69104b4c9b53ccad6c55e9e8c5211ec82d1fa5893dc15a5"
+      "bytes": 2258,
+      "sha256": "86d588d6746e34a71e4934755dcfe7c5e8d89cbc68babbcc49953f54de29207e"
     },
     {
       "path": "docs/images/collision-paused.png",
@@ -403,9 +403,1169 @@
       "sha256": "975c72f29e8ec312fd5b6637ee36711601e04e3b41b0dbc6dbe3a0ee4a0309de"
     },
     {
+      "path": "stages/02_next_stage/CQL_REWARD_STUDY.md",
+      "bytes": 6794,
+      "sha256": "85f0f888cb70548cf4bf4249a8ff42a5cd37d06461f59dd1723a678918aaacb5"
+    },
+    {
       "path": "stages/02_next_stage/README.md",
-      "bytes": 453,
-      "sha256": "c8881e1d8541a4db7283228dc8b03183802332a6b8f4e54b0165b5a028cf0c0e"
+      "bytes": 5229,
+      "sha256": "28a38762ce9c754938d16759b254eb2a1dbd65224b6aa7bd127a347451aa8c9b"
+    },
+    {
+      "path": "stages/02_next_stage/analyze.py",
+      "bytes": 2677,
+      "sha256": "3a800d4a18502f0f2dc29ff04026b8c682cbe8eb68e8b191684398d354b291fe"
+    },
+    {
+      "path": "stages/02_next_stage/analyze_followup.py",
+      "bytes": 5300,
+      "sha256": "bfe3887c44a483dae5452a22a8717ab7ff5f9555bf7544c390abcf32cc7251da"
+    },
+    {
+      "path": "stages/02_next_stage/cql_followup.py",
+      "bytes": 11506,
+      "sha256": "92691d3664ee207698f5ea0f05030a0c1924703b15f55ffc8099953623b5e00a"
+    },
+    {
+      "path": "stages/02_next_stage/diagnose_policy.py",
+      "bytes": 1883,
+      "sha256": "d505de2add108cf8a8b2e1f8427c4602d7aa7cefe2cc4f28dac41ff85543161b"
+    },
+    {
+      "path": "stages/02_next_stage/experiment.py",
+      "bytes": 20478,
+      "sha256": "06ba1909ed91f39bfd3a95258ca836f6d2a577bea70996673a2001915781253a"
+    },
+    {
+      "path": "stages/02_next_stage/publish_followup.py",
+      "bytes": 5280,
+      "sha256": "883b3d158b5c6af1a4b95482fafc6e018731433eb427074fccd8ce844eb4e501"
+    },
+    {
+      "path": "stages/02_next_stage/publish_summary.py",
+      "bytes": 3408,
+      "sha256": "021ace6dc1356d6deab661d05c53f63c08052dbd5f3cad898248e3c3310f83c3"
+    },
+    {
+      "path": "stages/02_next_stage/replay_risk.py",
+      "bytes": 2962,
+      "sha256": "6a02b2d9ce39b0e9d929a6477d2054d34380d8d45f3fff394993f240a824926d"
+    },
+    {
+      "path": "stages/02_next_stage/run_followup.py",
+      "bytes": 3467,
+      "sha256": "d454c816bd3f5da913e8fa48e1e7aa84cd51b0fff8498708f6c655e357015522"
+    },
+    {
+      "path": "stages/02_next_stage/run_seed2.py",
+      "bytes": 578,
+      "sha256": "1303ed1d8a0e57886948e006f598a856dc227ee6c47331215117ac1bc5b1ed6b"
+    },
+    {
+      "path": "stages/02_next_stage/run_study.py",
+      "bytes": 2784,
+      "sha256": "a00094e1b754efbf8c2c4d0da6139ffdd03b8a6179efed651e3d7eb516222410"
+    },
+    {
+      "path": "stages/02_next_stage/safety_reward.py",
+      "bytes": 5516,
+      "sha256": "108678bbb18220f998bf713c82bd0b1b8bd2c50f484bf51199338fda595c0540"
+    },
+    {
+      "path": "stages/02_next_stage/summary/README.md",
+      "bytes": 1871,
+      "sha256": "e7343293466e48567216eaea2d98daf4e6c57bebae97a670c1e3ba114f9fb3ce"
+    },
+    {
+      "path": "stages/02_next_stage/summary/all_results.csv",
+      "bytes": 8569,
+      "sha256": "af6e9579509d9127b54c6bf3d83a8b2f454036c0772fdfe80b842c68e77b4ec0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/analysis_protocol.json",
+      "bytes": 650,
+      "sha256": "75ad139f595e0d6195898c42cc4e7421ce1ed12070c7f9b30482ee6ef87334e8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/checkpoints.json",
+      "bytes": 2276,
+      "sha256": "df5b97555f4a86a4a7ced99b29870620ac6fc99bf4dec5e98e2ff867937827cb"
+    },
+    {
+      "path": "stages/02_next_stage/summary/comparison.csv",
+      "bytes": 1963,
+      "sha256": "37edda4d56f737741e6c9a51ab95c47fe2fbe63d74a62575aa78db790080c3c1"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/README.md",
+      "bytes": 2776,
+      "sha256": "82c06c7c83efad16f71de037a84b04e24bd1012ddd2cd6ccf527569f685c2181"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/all_results.csv",
+      "bytes": 7593,
+      "sha256": "db547e17612b900bea5e869da1bf483b49b250c3590903f20af92aaec82fbbca"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/checkpoints.json",
+      "bytes": 2150,
+      "sha256": "5bcdca2afb525e63840edd8f35133023d21fd393a2797c4e5761c8180ab40ff8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/comparison.csv",
+      "bytes": 2742,
+      "sha256": "8e380b1370ad9c5004e2482a4005995c5102ea5d5cd137659ac7c95e91f55a3d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/figures/test_results.png",
+      "bytes": 108019,
+      "sha256": "e64b586967482ddd5d2b55f38fef8e4b8eda0cd5dbffd905d66eb1e1880e95bb"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/figures/training_diagnostics.png",
+      "bytes": 330323,
+      "sha256": "3d5a494b090987d143eca51735dfefd3b84d66139e29f1a33109821517d9fc80"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/paired_differences.csv",
+      "bytes": 634,
+      "sha256": "80969218838dcffb93dd701b70d3ab63a5421132184d3f78f21f770fc47d13f2"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/reward_audit.json",
+      "bytes": 2691,
+      "sha256": "ed365d5ccbddf61113b3626fbf590ea5a13d3a5b6aefea6221529add6dea206b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/reward_spec.json",
+      "bytes": 925,
+      "sha256": "5f447f40013927270ef9d31d8382cf7682846129c6738fcd6bc75f49c2fb6a41"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/risk_comparison.csv",
+      "bytes": 4094,
+      "sha256": "e98e0c5f10c5b25781cd2f7148b41360cb2794493195c9175289d6de8632276f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "be3c9ca351bb5de0214984b8ce8e292d1e5c006fee722e9fcfaeae17142cb01a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/config.json",
+      "bytes": 3644,
+      "sha256": "8698d78ca1690e90a1e10bcf902a552c7d70012a9743da7c108e9228aa10fb2f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/selection.json",
+      "bytes": 700,
+      "sha256": "d33c78895f75e00c7029efbc77f4deaa9a23a71f3542a6577eebb2d96e3bfc34"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/test_episodes.csv",
+      "bytes": 18549,
+      "sha256": "e628056bb03fb47e541a94af0188ce85e4c9e0f4b84706eadfefa8af692dcfcc"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/test_metrics.json",
+      "bytes": 794,
+      "sha256": "3d9feb56297bed91e61736f338cc5ce67fe1d588df5a8d02ad8650149cf03e0b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/test_risk_episodes.csv",
+      "bytes": 5621,
+      "sha256": "fb3914e57ecf018f7921353f277c510a5737b3ae53c06fd8c5bf3c7c04d7b210"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/test_risk_summary.json",
+      "bytes": 418,
+      "sha256": "74bd0a6399b756e0744844b1723cbac1c64d3848b2dc90f4600063957a691421"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/training.csv",
+      "bytes": 20156,
+      "sha256": "3c64ba0030bb29215a21411f0c385c7bb14496a10616e9f84bb1b501112cfea8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed0_s30000/validation.csv",
+      "bytes": 184,
+      "sha256": "6a546f16ba5fab4ddf7d1702a46a8044e15f077dd0a795168ba83742544c342b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "2c664a81f716eb2c9413e2e5000b6ebbd800229837b28df7792db217f0a45fcd"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/config.json",
+      "bytes": 3644,
+      "sha256": "66d2b0366564f26dcb00ee5c08c2f0e85603a5450473fc6868f56b7539316b85"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/selection.json",
+      "bytes": 703,
+      "sha256": "369af20462b5b52aad38cff0270d4eb140895807f659873dd578d0aaf0120304"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/test_episodes.csv",
+      "bytes": 18469,
+      "sha256": "b86122d066ff1c003de491fca6322b261eee426281b29235acbea3627a94a726"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/test_metrics.json",
+      "bytes": 795,
+      "sha256": "82391509e06d957aab04620ee54d7e276a8a8e0d27ea494b7e18a6996167cd42"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/test_risk_episodes.csv",
+      "bytes": 5731,
+      "sha256": "ddd79f9a236dcddef5ae583c0c1c1db015b8eab231f7df6689cd0598b43dda3c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/test_risk_summary.json",
+      "bytes": 417,
+      "sha256": "5855335964745408b6d30c9f47f48a75c46f474e0be2d3f3e73bb816d3df745c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/training.csv",
+      "bytes": 20155,
+      "sha256": "8aaf13155c05cbaab84ef335820652fd13179c65d96a4979a138f878747e47cd"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed1_s30000/validation.csv",
+      "bytes": 183,
+      "sha256": "49edd60cb12c0e9cd06298c7421d43742d24d2be518b4350a22bbe47745393c0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "57ac1612f74c8f37766743e201a5113604f7f8a7fde1f0afd879f1a495aac463"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/config.json",
+      "bytes": 3644,
+      "sha256": "9ed6f26886c454efd5d9041d5d613e8fee9152af5b9c915db56d7984a469f7e4"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/selection.json",
+      "bytes": 703,
+      "sha256": "65c14337783fb4da70b86ec41f21ccb5d9d12e1597483964c5a6ceb95a37fbe1"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/test_episodes.csv",
+      "bytes": 18429,
+      "sha256": "0e14dce8aecf5d8af81eee0093e8d3a54250576501d1c26915e9aa388de45178"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/test_metrics.json",
+      "bytes": 794,
+      "sha256": "4be5278369353a5d0a0c60f9c4c4070c388fd36046fad17c950164c730a84f39"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/test_risk_episodes.csv",
+      "bytes": 5706,
+      "sha256": "90987a9ca5ba0356735de89a8c2849113441bb2ee7702163efa3a0ce8d3559e9"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/test_risk_summary.json",
+      "bytes": 419,
+      "sha256": "722f64afbf03417ff28573b64f9584196fdcdfb3cdba73864d7a2ea48f098fc7"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/training.csv",
+      "bytes": 20108,
+      "sha256": "1ea2d1e59c2b24b2e0bbcc866aee426882d1ac1662629ed642de06da5154d12a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_safety_seed2_s30000/validation.csv",
+      "bytes": 183,
+      "sha256": "b0dd0207317a7d71d2bc4005f4b811410b7d62482589d3429ef7b2bd01ea8816"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "628c041a28166641ac7888e222a6d008abf8711f181950cb46439985016b0583"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/config.json",
+      "bytes": 3633,
+      "sha256": "fe2d1dd32b5346cfd79e38d6d9b73e46c4d3220df6080422074f3ecd9ee12213"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/selection.json",
+      "bytes": 701,
+      "sha256": "017bf4b896eaf7a9ef5976b7755edfbd6861be5cef3d6c0f77cadc5eb71c2025"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/test_episodes.csv",
+      "bytes": 18515,
+      "sha256": "1e790e5a26891631ac0e960f614d45243dfcb9691913386c04227fe8841defd9"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/test_metrics.json",
+      "bytes": 796,
+      "sha256": "7704fc669f8a6622facab366d65c7ba58219243d9e340a04a6e45f669eeaec30"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/test_risk_episodes.csv",
+      "bytes": 5560,
+      "sha256": "34e7e1e719ec7648d3e793054cd1f5c6b4f4b3846698531b041ab72ae97bba74"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/test_risk_summary.json",
+      "bytes": 417,
+      "sha256": "aa32b9d067fa09edf748555c2028d6f2b5daf5fb00977f7d549d5b55d49afaad"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/training.csv",
+      "bytes": 20169,
+      "sha256": "120beb67192965699280a758d1654b24d0940604555444c2318ec6580c6bcd05"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed0_s30000/validation.csv",
+      "bytes": 185,
+      "sha256": "63e5f2b07daf037d363fbabb5c5cb5ed9b9cf3d30372e8c6cad4fe1ac4583dfa"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "78284b5975f953362912e569e989e939fd9b4fbe9eabbb2c18bea810880b935d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/config.json",
+      "bytes": 3633,
+      "sha256": "0cee1fc647aed4bb1b6dc29ffc3223994b87bc1504d91712414733ff42ed10ce"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/selection.json",
+      "bytes": 703,
+      "sha256": "e4f16dcbe2db2a346b5b2058ab57e1b3906407c54af5e74e7ee20a7ade03f957"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/test_episodes.csv",
+      "bytes": 18515,
+      "sha256": "63a43f4ab37cf668234d036e074197e871d0177b12a060a6adb780dfa4102227"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/test_metrics.json",
+      "bytes": 796,
+      "sha256": "6172871fd6dc3266f0a01f31b1a04f2c7fd0e543cc773c24748f92770cdb3009"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/test_risk_episodes.csv",
+      "bytes": 5353,
+      "sha256": "aa3b6cc6b67bb5cbd5f78bf6c7cd6ae319f1c9d7277d999a5fdd17f9d705b45f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/test_risk_summary.json",
+      "bytes": 417,
+      "sha256": "010da8cf4dc8628a0d4505c2eee8c829d275843238ee960ae454f805ce032b7e"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/training.csv",
+      "bytes": 20185,
+      "sha256": "1eddff9c988f79e55dba32b83e1963474d05c82f0806d3ed87d6a9cd11da7859"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed1_s30000/validation.csv",
+      "bytes": 182,
+      "sha256": "9bd5423a1ed80a515c00c4fef26fce255ad0bd6631161c77f31a11612a8da8d5"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "3fc2f122c819ee0769755a8e52584995bb9eedcb6fc14bb4a797740112e60416"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/config.json",
+      "bytes": 3633,
+      "sha256": "afb94378c793857c9102a29f40bf8cb55cd5a895cc80add9fedc5e20977e4b65"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/selection.json",
+      "bytes": 703,
+      "sha256": "34291ef85593a052c9da227afb04f02cb061d91ddda0d628f3388faf253a8588"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/test_episodes.csv",
+      "bytes": 18449,
+      "sha256": "949a3747650d35908763a0f383a427ef532357de569cd043e76bddca49167077"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/test_metrics.json",
+      "bytes": 792,
+      "sha256": "5286bddb60f8c509a20b25b57417ed9fc08bac3233074b846293a42e26e5a84c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/test_risk_episodes.csv",
+      "bytes": 5654,
+      "sha256": "e32241c59a20d50d962c800c5a7fb25df94952892d8a04fe13beb6a67828f692"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/test_risk_summary.json",
+      "bytes": 418,
+      "sha256": "3467df23bd4fd3444c42636a053a43baf033f138a5e682b2e129c3e440444f39"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/training.csv",
+      "bytes": 20081,
+      "sha256": "9723ea417e8696a5f20faa312e5827c2d7c0b9594bf1914f82f92ca92cd6d054"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_likelihood_seed2_s30000/validation.csv",
+      "bytes": 186,
+      "sha256": "396149bc26b0bfa0a2900af6d6a293ad30cc95a40be50ff44a561b1d20028027"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "706cebc8d9b622ff8b4ae3707ba7464c7de8874afd1776f48ae90e5055cf56ec"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/config.json",
+      "bytes": 3632,
+      "sha256": "c114b77dab05b9f958550c8d7414d6e14086281d5894e26fde43c8a1f20c992d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/selection.json",
+      "bytes": 701,
+      "sha256": "aac169a7361c372f5e59909cbc810168b374bbe7df906b1f3e18cbd941d241ae"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/test_episodes.csv",
+      "bytes": 18438,
+      "sha256": "fb07f0600dc6f52672da0021385031e51ce54cacf70130dc48e183fb26bcfd52"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/test_metrics.json",
+      "bytes": 795,
+      "sha256": "b4976ab7af6ac02a3db65c2eab04e28e58f882ab15a17d3ec34ae0dfa1f20037"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/test_risk_episodes.csv",
+      "bytes": 5909,
+      "sha256": "3baef7e0af3415f2962e9158c308562b3ad0c4e942f7f9574919d1f930ec1f2b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/test_risk_summary.json",
+      "bytes": 416,
+      "sha256": "c984f3ac02eec3c18a0cdc07a0fbf0150c6bdb129cc93e49a45c37d2217374ed"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/training.csv",
+      "bytes": 20180,
+      "sha256": "7409b5a4b580ab58155488d7614c9e57ffb05600b32dab240cefa98fc60eb519"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed0_s30000/validation.csv",
+      "bytes": 184,
+      "sha256": "71ef5f1e753a525a725040b57b7cfe9663864d008473eea90706d9c5a3843296"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "83f31779995188c6b97466b82609021f0292a89fe42a82ee4817d368142f1968"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/config.json",
+      "bytes": 3632,
+      "sha256": "ce7ecd8f514e0ff95e70940fb4aad61334cff1b2ed1d6dfb38054875fc3e93d3"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/selection.json",
+      "bytes": 704,
+      "sha256": "f616f46c7985525cb75361e0173e964f2c4a2273d847adc1dc411330e3f6f4ca"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/test_episodes.csv",
+      "bytes": 18447,
+      "sha256": "c42e5060ade4d4d06335b6cdaecc30f4a7d0be4779229e8c3ced6f4e34239ab8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/test_metrics.json",
+      "bytes": 790,
+      "sha256": "1abd15087735a8fc3fa870e36ed8b3c241c49588c40859b085dcd496e385ba42"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/test_risk_episodes.csv",
+      "bytes": 5763,
+      "sha256": "4a8000852663895f83bfb3fe1222fce50ce1bbc609da49f36a9e24edc0cf052d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/test_risk_summary.json",
+      "bytes": 418,
+      "sha256": "7dad3d37aeaa1825aa14cfd38270844398fe64884295d4407293cf1a62d39f05"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/training.csv",
+      "bytes": 20081,
+      "sha256": "bed2255cc69d9d207cf68437a18c70752a94233cc19b15c95ae3019618516a85"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed1_s30000/validation.csv",
+      "bytes": 182,
+      "sha256": "6d15eab5033d9cee3c39ad0781e2fececb56f1dbca5eeef381c50bb2c2d84766"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "e3564cc97fedbdb921da2644b7d1a3f21f158399fdec00cd9c1c8f5efe7d19d1"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/config.json",
+      "bytes": 3632,
+      "sha256": "d7a843a9203f27f57a7f7a59b601d759e0b289bf6d82d37a363bfdcd5a43953a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/selection.json",
+      "bytes": 705,
+      "sha256": "6778e6c0abd0caad04af5ee730f119059d09c5d62d197f999e13c89fe769a231"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/test_episodes.csv",
+      "bytes": 18420,
+      "sha256": "1695d9a3a30262af59b6d773d41a50c0f723d88251c19226539fc68a2fa15840"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/test_metrics.json",
+      "bytes": 794,
+      "sha256": "12eff94239b3252c03b2faa3d95a4178e5abad7f62c2f9b18198d928f84e62fe"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/test_risk_episodes.csv",
+      "bytes": 5961,
+      "sha256": "fd2b53f5e5cc9fc7b03e144dbb85f2c8ae3b2802e20dff6b8e5a8626184b86bb"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/test_risk_summary.json",
+      "bytes": 417,
+      "sha256": "c8c53376171a7b5f5cf6e9e118e58008de7e44beec74ffa7f399af7b0603bf56"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/training.csv",
+      "bytes": 20159,
+      "sha256": "2af7d13b779aaa323d817d473873b38d3fd9e2a889b785f012c66e9016a3eed0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/raw_mse_seed2_s30000/validation.csv",
+      "bytes": 184,
+      "sha256": "b2dfd59bc2850cffaa5542f807605d4b367146243616479df3835f43783bc253"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "6e09f7976d2a56973c6e36a8004342cdc614dd80dd834175215b995a67f00690"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/config.json",
+      "bytes": 3652,
+      "sha256": "e00148ba96de6b738f4034b30906ab0bcf40b1d9e7422206403d1ae38b496b79"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/selection.json",
+      "bytes": 704,
+      "sha256": "bdf2cb6cf02e464bb823c3ea7353e7ad9198da0f602078078cfc872154a067f0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/test_episodes.csv",
+      "bytes": 18530,
+      "sha256": "cc1d06142c16496dd4e4d73fa032f140325e190dab5fb1a8d914bfc721166f0b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/test_metrics.json",
+      "bytes": 795,
+      "sha256": "c4d1495c892f0ddac8c04fffbc9cc0c9d861fda21820285b4da5a3b439b7caea"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/test_risk_episodes.csv",
+      "bytes": 5715,
+      "sha256": "5117ec0486a626e66ce086f212fe6d3ade3e019312897fd627746940844f1a1f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/test_risk_summary.json",
+      "bytes": 417,
+      "sha256": "7199b29d7af7c8729a0318d37ad7db36097c268935fb8d557b0afc8d143055de"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/training.csv",
+      "bytes": 19949,
+      "sha256": "d503e3b7386c0c66db95b273ba056654656c92d6d660c82dc4a5498ad584a586"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed0_s30000/validation.csv",
+      "bytes": 183,
+      "sha256": "2a40096877824ebc034fe1e9c84565958b21d1d99636aed775cd1eb29a508031"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "70b6772d8876ec0fd9a0b09ca7cfe4fe99234a23b8d592824adfa9f453b873fb"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/config.json",
+      "bytes": 3652,
+      "sha256": "c486b2f9d16a50bede8e1ce85969af9ad0429aef5b302577882535b0266a41b0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/selection.json",
+      "bytes": 700,
+      "sha256": "8da93564e0e9d145b4d4a6b63f808f3a3a107a6e557459cae21c268216ad36e1"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/test_episodes.csv",
+      "bytes": 18520,
+      "sha256": "e72d4269b82a69dc15bbc8ea08773ba3d5e3eb6e35a9c61b00ad89158f0bc500"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/test_metrics.json",
+      "bytes": 793,
+      "sha256": "857f3144faf21ec06200bd5cb3ec9a8f61bf0a39f72272542290356296481f51"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/test_risk_episodes.csv",
+      "bytes": 5521,
+      "sha256": "ea736743b78f7213460ba2f18ec0cdda775b4edca85169a172c836abbafed38a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/test_risk_summary.json",
+      "bytes": 417,
+      "sha256": "78a3e0310a92e40cfcd9a7d214fcc6835dcd7a55b1f059ac736536e5d6e686e5"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/training.csv",
+      "bytes": 20037,
+      "sha256": "30d7c2346d7d994f2adf6a6e436b7cb4adcb8dd70071286d81ef6f44a9607bf8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed1_s30000/validation.csv",
+      "bytes": 183,
+      "sha256": "53b48987f5b2114763b09ea4d470ad3266cdce9fb95544fd8c8e376af7fc87f3"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/completion.json",
+      "bytes": 76,
+      "sha256": "eb93e42d5d60124d63e16c7d567f03bcd6e3b8c5bc6ace26bb57ce92c6a4ba7c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/config.json",
+      "bytes": 3652,
+      "sha256": "2725c7453f7bf8987a8fa3eb591eb73aab8e9fb090e978d16c70bdba0177936b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/selection.json",
+      "bytes": 701,
+      "sha256": "5474debf23e8ff19135300b754867810a1577ffa2ab1ac3f35c6c88369e63a39"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/test_episodes.csv",
+      "bytes": 18595,
+      "sha256": "0f32b076e37293c90dd517751e0ddda6f02c0bf7e25a68769fd89de34bc9f441"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/test_metrics.json",
+      "bytes": 795,
+      "sha256": "aa20a1d5332ce6e0092ce7289e49a00df729bb867a8be643ac5427a9e5f2321c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/test_risk_episodes.csv",
+      "bytes": 5519,
+      "sha256": "116be880a981b2f7e6f1ff104f6a482a308b8e7e6622eec5eba3c5f163c56960"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/test_risk_summary.json",
+      "bytes": 418,
+      "sha256": "ccc8c86eece576576767beca8e7568a19b7b9b2279f067172fc9925e48d21ecd"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/training.csv",
+      "bytes": 19990,
+      "sha256": "3cc2116c27359bc16f7021f3982e19afe9d6e2d1f9076595a0343f97ec20569d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/runs/scaled_mse_seed2_s30000/validation.csv",
+      "bytes": 184,
+      "sha256": "77c49c1cbbfb1bfdab56a1db09341df6ccd9b0e41866684df4811b57ea0e44c5"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/source_hashes.json",
+      "bytes": 636,
+      "sha256": "e7157c12d4b45d2c6655760c73f156d70af5ab35a56ae2cd6c664deae801ce97"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/study_plan.json",
+      "bytes": 1430,
+      "sha256": "0d264746758afb9dbd73e5177e3d1cc6941d1d7e8d8d9540ecec52adfcadaa65"
+    },
+    {
+      "path": "stages/02_next_stage/summary/cql_reward_followup/verification.json",
+      "bytes": 3045,
+      "sha256": "8cabb5dee191e16d129ce0ff125a7fd154714adab3652bf46411935e8c876b8a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/data_audit.json",
+      "bytes": 2169,
+      "sha256": "0d9d4f15281826c7f5d53d13bf13516fb95b8cbed93ed1a601c47d7a458811de"
+    },
+    {
+      "path": "stages/02_next_stage/summary/policy_diagnostics.csv",
+      "bytes": 1966,
+      "sha256": "b77c9e1109fa0fb15e868139acecf77522a67e9320b65f9b58bdb6233ef89d2d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/completion.json",
+      "bytes": 85,
+      "sha256": "5aedd3606dfbcd7f14dce06e30cbb55eb2de13d0d4ddad46afbf0d24959b68b9"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/config.json",
+      "bytes": 3064,
+      "sha256": "f5c04c46676b459484fe6dc7c0d6cf81e4d17caf4c092bf9cffe9c5b9ee7a4d3"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/selection.json",
+      "bytes": 705,
+      "sha256": "aa56dcf2ca39df33386238890c0fbc0a18a045d0bab1fe10d388826fa5124e03"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/test_episodes.csv",
+      "bytes": 18539,
+      "sha256": "7552cfb46f639c772be8619cd4c12ca3400f2f6bd138327a7e4c212ec96becb3"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/test_metrics.json",
+      "bytes": 836,
+      "sha256": "87d171c9ee231555362c7434a908bcb216f92f355440a1b4fa9fb02529ec52cf"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/training.csv",
+      "bytes": 4076,
+      "sha256": "481c8bed91c216d5117f9edb969376de8168fe605890ac94bae43e3fe2eeb04c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed0_s30000/validation.csv",
+      "bytes": 184,
+      "sha256": "20552d890b4af8e00b1569b359de61f9860f18f20004da03f1621852fdea7c33"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "6a672ac09ec2abc97f2b3e28baef2bc44b76848c675ba0f7090542eb70464f7b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/config.json",
+      "bytes": 3495,
+      "sha256": "ea8f027495c4d028bfcabf0141e3fba5f17eed0f15e2844eb80f25936cc82552"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/selection.json",
+      "bytes": 703,
+      "sha256": "07f9818e1c1ccbe2c35076beb26a7e849fc7a57197e84de770cc1d1222778793"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/test_episodes.csv",
+      "bytes": 18547,
+      "sha256": "eb98a2bb53667865f0ce63c8cfbae6e9142b77d5b56321186abed942f4edb24b"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/test_metrics.json",
+      "bytes": 837,
+      "sha256": "276ef2c328b6b269dc00ee394f3a62c1af4537f388a6bf18df6dbdf18abb97cf"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/training.csv",
+      "bytes": 4147,
+      "sha256": "aeadee112ab378343791bb45ae2bcb8e0644109c7cca352e07038d024ae6ff68"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed1_s30000/validation.csv",
+      "bytes": 186,
+      "sha256": "7a78c450637af18d419f422c4f583ec59ee42bb3a3bfc5ec32b74f0875bd8628"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "e64960414ccffb89965f831a59bf2ea7484f179986641c62978610118aef68bc"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/config.json",
+      "bytes": 3123,
+      "sha256": "f1d98c40ff164e1dc2b0f8f03a52b922cf47874a4433b91b59c78d46b3c4214c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/selection.json",
+      "bytes": 702,
+      "sha256": "60778ddbb1b2ee1905a7d2b8c07ade641a3ca96754912d04751a50e1b9ed0f64"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/test_episodes.csv",
+      "bytes": 18600,
+      "sha256": "9965e8472317e6996ecb00990512850a2f408fccbae265ff87b3fa851660eaf5"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/test_metrics.json",
+      "bytes": 838,
+      "sha256": "3fc3ccbfea234a7fe966c0538dabdea932b867002a9e00ce1d1c29708b5d14cf"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/training.csv",
+      "bytes": 4073,
+      "sha256": "4d6ded4d140c98ca769dcbd6056fe6420cbacb964ddbaa19c9a051d77547c74a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_acceleration_acceleration_seed2_s30000/validation.csv",
+      "bytes": 185,
+      "sha256": "340d58b128400d6ffa84f53b1c2900d01740287f08a2c5a445553677fdedb225"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/completion.json",
+      "bytes": 85,
+      "sha256": "d4b1c33912eeb62603bd2cb76b6938c336fb819a38bc19103d69315c8d80e24a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/config.json",
+      "bytes": 3050,
+      "sha256": "01f05c8054e7a7b9417129918ee23f0bbac31554541718831b5ad59f3a43fc6f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/selection.json",
+      "bytes": 704,
+      "sha256": "9cf14ecedc59cfd209cd6bb4e30950a6dae07d151ba6dc0cd7f4ac110779dede"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/test_episodes.csv",
+      "bytes": 18759,
+      "sha256": "be2a8c991fa19c0878d98990e27b51a4602e3f0e749abd7c9c60eff882575573"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/test_metrics.json",
+      "bytes": 841,
+      "sha256": "c7199d0b58afb2380aaa551927bd980b80d9160e80acb8bd12055b6ae94f303e"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/training.csv",
+      "bytes": 4184,
+      "sha256": "673e04031d5e66331459253382e7731e6eef7e117758ddf7d356fdffb8579b6a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed0_s30000/validation.csv",
+      "bytes": 187,
+      "sha256": "5e3de548f5ac993502179c2368818741133f05555f4222dad5ee015109f60031"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "4707064588b5ff3aa31083206aa456076d7f9b03ea1adc352c77881ada4aa272"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/config.json",
+      "bytes": 3481,
+      "sha256": "241e909d90148b31d8f93d329ae731459f8e3a10781ea590d58340093f416c54"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/selection.json",
+      "bytes": 705,
+      "sha256": "1301d0119227973af31273e9ebcc0db044110bc271ca0cbcf3f26703d6b92469"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/test_episodes.csv",
+      "bytes": 18762,
+      "sha256": "341c8f3660212f24efb2423c4aff06e652810f9a2a05087d73f55a405f3b3c38"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/test_metrics.json",
+      "bytes": 842,
+      "sha256": "461fad4027f30afc39e1d67b6635b9127f9743bc5f731eaaf38b09e53868649f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/training.csv",
+      "bytes": 4172,
+      "sha256": "661173d405b936865f18aa0a2707ca5e6d056a5c9cee892aee0f2384818540a0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed1_s30000/validation.csv",
+      "bytes": 188,
+      "sha256": "e8e9b3dcb8ca754d450e1247dcf35225b15acf44ca9ef56904ceb4c2427e4a10"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/completion.json",
+      "bytes": 75,
+      "sha256": "fe1cc1ffb0cd5e6fdcb935a9a30c23c83808e285ea5a4067a781edab392e6c27"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/config.json",
+      "bytes": 3109,
+      "sha256": "4ef9b9efb4f584f8345bdd1d58aa6ccaf6ebcba21abff1ca9b1fee0aecce5661"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/selection.json",
+      "bytes": 705,
+      "sha256": "ddc6f26b8d5af9eccd55243baf2d81fe602e9de5603c0dbf3c6cdded70717d21"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/test_episodes.csv",
+      "bytes": 18767,
+      "sha256": "7948eb12f52fad134dd786aaa01541c24a64e0313f461b42b1351a6db85ac507"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/test_metrics.json",
+      "bytes": 839,
+      "sha256": "c72b9af686e6a736ffb4269b9fe6a680ff0fe9b397f6c99cb1cb1fecc6cb9102"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/training.csv",
+      "bytes": 4169,
+      "sha256": "a28908a4ec219d0dd6e0975ef26f730f1fde02ee7e9d603d4655de36752a6905"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/bc_speed_speed_seed2_s30000/validation.csv",
+      "bytes": 189,
+      "sha256": "6ad6b71f8fb7cd945d4a999ada6c08353b04170f143f54bc29bfb381af9aa651"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/completion.json",
+      "bytes": 85,
+      "sha256": "8bd04ce24be06225ddf93fba9453406ff1db09d66e93e37339e1af6112a0c97e"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/config.json",
+      "bytes": 3194,
+      "sha256": "a850b6d22c11a3467a3cc8a6c5424542b6d5ee3487666dce46487401e26d191a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/selection.json",
+      "bytes": 704,
+      "sha256": "fa716c2d92ef393bbc0b5fe481fa925ea19272e14cebf1467a384d2349392dda"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/test_episodes.csv",
+      "bytes": 18384,
+      "sha256": "c92d212806ec4a4b442f5127376c569a5070fef1f6e493e0312c8e2917b129b2"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/test_metrics.json",
+      "bytes": 837,
+      "sha256": "838d3da29ad3a20bd09baf55e17042ffb51b91529773c156e09184ccf4b8b1f6"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/training.csv",
+      "bytes": 11637,
+      "sha256": "c843b7ca758af9156df9a9b6e4b1a0956536d9e4ad96e4e416eef30017627a3a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed0_s30000/validation.csv",
+      "bytes": 186,
+      "sha256": "79cebb5c33e1587ef9020dfa69998a01582cad2d0794909f51ab71a0e83f883e"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/completion.json",
+      "bytes": 85,
+      "sha256": "2f1bcd483c1f7a7fb2b2061a7ff1095050d6949ef97b9cc4059356197306c883"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/config.json",
+      "bytes": 3566,
+      "sha256": "f7b62c94061bb3bf65de6f32382ebbf1f33965138089fcdacaa1e3245e9c3db2"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/selection.json",
+      "bytes": 703,
+      "sha256": "56d9df4d3db3786a48a9a7daa89774616d7c7a28bff395a1457425b8948180d8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/test_episodes.csv",
+      "bytes": 18385,
+      "sha256": "53638a5fc874c9219541bc7256476c7515266399e760604624743c130a0fbd93"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/test_metrics.json",
+      "bytes": 838,
+      "sha256": "eb8b51f4314f50f89d9a1c8513dafa3fa061a459a6ad4124081fa898f17b06bd"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/training.csv",
+      "bytes": 11611,
+      "sha256": "887c824bd932683e9f1c1a9ef7f1cfb8df96a417f49663f80c3811c8ba1d698a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed1_s30000/validation.csv",
+      "bytes": 186,
+      "sha256": "3a9e74a4f19ea1d34ee29d5b6f927ae186e2fc3a02517a8721089d83fa2c0768"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/completion.json",
+      "bytes": 85,
+      "sha256": "ebb756316ef45083f72cc2082a7c816b9a47d95704266292e18bccdeb8e67382"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/config.json",
+      "bytes": 3566,
+      "sha256": "f75433e4ae6b545cafe442587cfcbbd5f9df85f9d052fd3efa476025af67846d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/selection.json",
+      "bytes": 700,
+      "sha256": "70227cf41df68b2c2c5ccae65f8b17817b7e7a128437d9e3495a5ee375d83f2a"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/test_episodes.csv",
+      "bytes": 18612,
+      "sha256": "9c45cdfdf980794f748c1b159b6e8970082f1e4c1c6910cf92d0b9547d0ff42c"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/test_metrics.json",
+      "bytes": 840,
+      "sha256": "6b946e543b7de579b065718633584f8057bf9427c9933a9c516664b21b354eaa"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/training.csv",
+      "bytes": 11705,
+      "sha256": "b8d667abdc23f9d4552a8e502685c7ebd7b350f36eefbb410ff7533558582254"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_acceleration_acceleration_seed2_s30000/validation.csv",
+      "bytes": 186,
+      "sha256": "61cb66fdd493221e8941384b3be6773a639840d3ff00bb5146c2cea89f9ff365"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/completion.json",
+      "bytes": 75,
+      "sha256": "8804a82376c89d9537bff944f439fcbeb8f7f6282c30a5ea11f4117c7281eeae"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/config.json",
+      "bytes": 3180,
+      "sha256": "6d81ff3dd4e486956ddc7ff8022e8460dd455121a981811ccb9fa446733add7e"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/selection.json",
+      "bytes": 704,
+      "sha256": "3439cd8ab655139cb03dba651421edbc5b956ea1986d59a8562458f5fc58a5ec"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/test_episodes.csv",
+      "bytes": 18493,
+      "sha256": "918a55e4cb09c8259108b23cda13e6ad9cec3ff4bba6a8f904a2936fc825f7d5"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/test_metrics.json",
+      "bytes": 840,
+      "sha256": "0885c5dd708faf5e9a6a37cdc8b6f891c8d5a4311859f8b7726a1c03f3ab91d2"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/training.csv",
+      "bytes": 11475,
+      "sha256": "b03794ad68566d63b0c8c5331eebf359aaa2fde8b2b1b38ae2963ec260f40f5e"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed0_s30000/validation.csv",
+      "bytes": 181,
+      "sha256": "666ce54dc256ca71b71696ce4933b04c88474f3196e85150625f69cd3c1b7da0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/completion.json",
+      "bytes": 85,
+      "sha256": "2e2183f20070a18dcf87667f1da43d62f2df88967d097aad68ef2f8896ecb60f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/config.json",
+      "bytes": 3552,
+      "sha256": "21e4232b54dbec616e8bf7cd4a4f9e74c1d2183df2e81dac114428ca41eae1b9"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/selection.json",
+      "bytes": 705,
+      "sha256": "cb40b0bc8a0a8c4dab9742c27183342de468c4d7622e5b4d293fa3dcf7e32d85"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/test_episodes.csv",
+      "bytes": 18380,
+      "sha256": "e449d6f34f01deffa54087f4586c017aa7d3265923f939b9d6b362b8546f0866"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/test_metrics.json",
+      "bytes": 834,
+      "sha256": "5950c82f10ee4052078d47c10ff9178364d83c49fda61aa988eda883aa501ac2"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/training.csv",
+      "bytes": 11356,
+      "sha256": "96382d23c1210326f56d1a15bcbb5b42b6ce9e3f7efcbed531266b1b7c0bbe4d"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed1_s30000/validation.csv",
+      "bytes": 183,
+      "sha256": "b8791250fc40ddabddecc6006d25e18f56a122610963bae39939a89d9f7103db"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/completion.json",
+      "bytes": 86,
+      "sha256": "cb22a33e291266001e2cebc2142e667bccd39fba9cabb5b30902176aaac9644f"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/config.json",
+      "bytes": 3552,
+      "sha256": "e65bf6c9ae5abf32a04be5bf0d84108549a9acaf23aed4ffc5d8e5ff5fae8cee"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/selection.json",
+      "bytes": 702,
+      "sha256": "b430776cf5e46a9e64340b1bd21ffd2b70b43836f3d5bce9e1ef765478f000a0"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/test_episodes.csv",
+      "bytes": 18452,
+      "sha256": "fda46f3b16f4edcabf33eabdfb7af25b089fec2daa83caf0302972cf3c9708bc"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/test_metrics.json",
+      "bytes": 838,
+      "sha256": "c127e329641c6480630c6e48b5a17ea7d59cc517705ebfb26c31df0422d300b1"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/training.csv",
+      "bytes": 11358,
+      "sha256": "4dd3b0ef67779f57710bb6ec517dfa40d4d81c40104afdbab1ed648ef8d17519"
+    },
+    {
+      "path": "stages/02_next_stage/summary/runs/cql_cal_speed_speed_seed2_s30000/validation.csv",
+      "bytes": 180,
+      "sha256": "d112fb67a131c1d78ae45b3a537211050411f36187b962d69ac754be5b273ebc"
+    },
+    {
+      "path": "stages/02_next_stage/summary/source_hashes.json",
+      "bytes": 721,
+      "sha256": "b9b97f4d0947a4a2fd55945d96779cdc02e1f1083a5e822be71f684dc22fc3d8"
+    },
+    {
+      "path": "stages/02_next_stage/summary/study_plan.json",
+      "bytes": 1377,
+      "sha256": "1d4c8954e9fbc7a6eb5bd7355c6b93284f6594428a811f4e1e0e949b815abb26"
+    },
+    {
+      "path": "stages/02_next_stage/summary/study_plan_calibrated.json",
+      "bytes": 1506,
+      "sha256": "9fa0d6f179de7aaee618dedf93cd8581c8b5bd59013a0a8402dbd4cab7111074"
+    },
+    {
+      "path": "stages/02_next_stage/summary/verification.json",
+      "bytes": 2156,
+      "sha256": "713b975d7d63e95b8e75856a521bb0bf678644c802049456561ab4a1205107e2"
+    },
+    {
+      "path": "stages/02_next_stage/test_experiment.py",
+      "bytes": 3521,
+      "sha256": "3800e0d385feac2738431ece37f10a77aecdb681e162e9eebb6cf8fe8c05b2c0"
+    },
+    {
+      "path": "stages/02_next_stage/test_followup.py",
+      "bytes": 4900,
+      "sha256": "cbc062f9bf66eb99a3a2a741b062188463085a6bec5f50fc1de4cfc8a45a203f"
+    },
+    {
+      "path": "stages/02_next_stage/verify_outputs.py",
+      "bytes": 2069,
+      "sha256": "20047ba45114a301190e5bb5f2e83f8fa658b5d83fbaffb66b6fa59b46caf735"
     },
     {
       "path": "stages/03_next_stage/README.md",
@@ -413,14 +1573,14 @@
       "sha256": "fdee3c413f2ec24b04ea3e48e3d4b535cc07083b95306989edd1240751b0fb32"
     },
     {
-      "path": "tests/test_restore_assets.py",
-      "bytes": 3086,
-      "sha256": "107849e463ff7a1c3433a54607df2823185de86043912bcd740bc0d17a345ea3"
-    },
-    {
       "path": "tests/test_dashboard_replay.py",
       "bytes": 3492,
       "sha256": "aa68b15b5216748ee2f034aea8d3f33fa996a5adfa9bffce2445086bc808cbe4"
+    },
+    {
+      "path": "tests/test_restore_assets.py",
+      "bytes": 3086,
+      "sha256": "107849e463ff7a1c3433a54607df2823185de86043912bcd740bc0d17a345ea3"
     }
   ],
   "asset_files": [

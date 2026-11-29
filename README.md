@@ -6,7 +6,7 @@
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-blue)](stages/01_offline_baseline/requirements.txt)
 [![Stage 1](https://img.shields.io/badge/Stage%201-baseline%20recorded-orange)](docs/RESULTS.md)
 
-这里保存论文研究的分阶段工作。当前第一阶段以 [offlineRL-INTERACTION](https://github.com/weiaiF/offlineRL-INTERACTION) 为基础，整理了 **BC / CQL 的 Python 离线学习程序、公开数据、六个现有模型、评估记录和交互可视化**，为后续研究建立可追溯的基线。
+这里保存论文研究的分阶段工作。第一阶段以 [offlineRL-INTERACTION](https://github.com/weiaiF/offlineRL-INTERACTION) 为基础，整理了 **BC / CQL 的 Python 离线学习程序、公开数据、六个模型、评估记录和交互可视化**。第二阶段继续比较控制接口、CQL 更新和风险奖励，保留每轮模型选择依据与逐车结果。
 
 **当前没有实现人类反馈学习或在线持续学习。** 第一阶段完成的是可运行流程与基线记录；现有闭环驾驶表现较弱，CQL 尚未稳定收敛。这里没有宣称复现原论文的性能。
 
@@ -15,7 +15,7 @@
 | 阶段 | 工作范围 | 状态 | 入口 |
 |---|---|---|---|
 | 01 | BC/CQL 离线基线、数据审计、Python 回放评估、可视化 | 已有实验，固定保存 | [第一阶段](stages/01_offline_baseline/README.md) |
-| 02 | 下一阶段，研究问题和方法待确定 | 预留，尚未实施 | [第二阶段](stages/02_next_stage/README.md) |
+| 02 | 控制接口、CQL 关键计算、风险奖励与多种子对照 | 实验记录与结果分析 | [第二阶段](stages/02_next_stage/README.md) |
 | 03 | 后续阶段，研究问题和方法待确定 | 预留，尚未实施 | [第三阶段](stages/03_next_stage/README.md) |
 
 阶段计划见 [ROADMAP](docs/ROADMAP.md)。后续改进使用新目录和新实验编号，保留本阶段的原始记录。
@@ -79,7 +79,7 @@ human-guided-driving-rl/
 ├── docs/                        运行、数据、结果、协议、阶段规划
 ├── stages/
 │   ├── 01_offline_baseline/      当前可运行工程
-│   ├── 02_next_stage/           第二阶段预留
+│   ├── 02_next_stage/           控制接口与离线策略对照
 │   └── 03_next_stage/           第三阶段预留
 ├── scripts/                     数据模型恢复、仓库完整性检查
 ├── tests/                       发布包恢复的边界检查

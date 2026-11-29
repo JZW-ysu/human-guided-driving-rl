@@ -1,0 +1,16 @@
+{
+  "group_count": 4,
+  "completed_runs": 16,
+  "main_runs": 12,
+  "seeds_per_group": 3,
+  "standard_deviation": "sample, ddof=1",
+  "checkpoint_selection": "validation only: success, then collisions, then ADE",
+  "historical_baseline_comparable_budget": false,
+  "held_out_unit": "vehicle, within same recording; not independent traffic scenes",
+  "main_budget": 30000,
+  "historical_budget": 105000,
+  "reward_changed": false,
+  "policy_variant": "residual deterministic BC; CQL-Cal uses BC anchor and Cal-QL-inspired finite-record-return calibration; no online fine-tuning",
+  "test_tuning": false,
+  "all_failures_retained": true
+}

@@ -1,0 +1,64 @@
+{
+  "splits": [
+    {
+      "split": "train",
+      "rows": 75764,
+      "acceleration_quantiles": [
+        -3.613719940185547,
+        -1.6629332542419433,
+        -0.025620460510253906,
+        1.1825744390487638,
+        1.880983829498291
+      ],
+      "acceleration_clipped_fraction": 0.0,
+      "nonzero_position_error_rows": 0,
+      "negative_rewards": 0,
+      "positive_speed_gate_fraction": 0.09049152631856819,
+      "forward_lane_neighbor_observations": 43767,
+      "gap_below_2m_observations": 878
+    },
+    {
+      "split": "validation",
+      "rows": 15934,
+      "acceleration_quantiles": [
+        -3.3620357513427734,
+        -1.6603660106658935,
+        -0.043517351150512695,
+        1.1501442909240722,
+        1.64337158203125
+      ],
+      "acceleration_clipped_fraction": 0.0,
+      "nonzero_position_error_rows": 0,
+      "negative_rewards": 0,
+      "positive_speed_gate_fraction": 0.08491276515626961,
+      "forward_lane_neighbor_observations": 7813,
+      "gap_below_2m_observations": 104
+    },
+    {
+      "split": "test",
+      "rows": 16613,
+      "acceleration_quantiles": [
+        -3.472118377685547,
+        -1.6772125244140625,
+        -0.018482208251953125,
+        1.1491044998168947,
+        2.0270421504974365
+      ],
+      "acceleration_clipped_fraction": 0.0,
+      "nonzero_position_error_rows": 0,
+      "negative_rewards": 0,
+      "positive_speed_gate_fraction": 0.0949858544513333,
+      "forward_lane_neighbor_observations": 9364,
+      "gap_below_2m_observations": 266
+    }
+  ],
+  "feature_design": "drop zero reference-position errors; append previous acceleration; normalize on training split only",
+  "reward_proposal": {
+    "progress": "bounded route progress or speed",
+    "safety": "geometry collision plus validated proximity/TTC risk",
+    "comfort": "acceleration and jerk penalties",
+    "terminal": "distinguish physical termination from recording truncation"
+  },
+  "reward_changed_in_this_study": false,
+  "reason": "Keep the existing reward fixed to separate interface/stability changes; no synthetic collision labels introduced."
+}

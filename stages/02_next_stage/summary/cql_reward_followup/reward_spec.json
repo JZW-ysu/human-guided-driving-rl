@@ -1,0 +1,23 @@
+{
+  "dt_seconds": 0.1,
+  "ttc_horizon_seconds": 4.0,
+  "headway_reference_seconds": 1.5,
+  "acceleration_scale_mps2": 4.0,
+  "progress_weight": 0.5,
+  "ttc_weight": 2.0,
+  "headway_weight": 0.5,
+  "acceleration_weight": 0.05,
+  "jerk_weight": 0.02,
+  "overlap_weight": 10.0,
+  "jerk_scale": "training 95th percentile, at least 1 m/s^3",
+  "arrival_bonus": 0.0,
+  "record_end_bonus": 0.0,
+  "uses_future_trajectories": false,
+  "ttc_model": "constant velocities and orientations, swept oriented rectangles",
+  "source": "https://doi.org/10.1016/j.trc.2020.102662",
+  "status": "project-specific bounded design; weights are hypotheses, not a universal standard",
+  "jerk_scale_value_mps3": 1.0,
+  "normalization_split": "train only",
+  "neighbour_scope": "five observations, 30 m radius, forward distance > -12 m",
+  "terminal_semantics": "keep original finite-record mask; no fabricated arrival labels"
+}

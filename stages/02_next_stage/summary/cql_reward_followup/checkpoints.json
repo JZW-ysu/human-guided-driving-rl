@@ -1,0 +1,65 @@
+{
+  "local_checkpoints": [
+    {
+      "run": "scaled_mse_seed0_s30000",
+      "selected_step": 30000,
+      "sha256": "b5c40c778a1f38da2317434a6f222c5babff6fd612553c9921b8b3f88c3d5bf8"
+    },
+    {
+      "run": "scaled_mse_seed1_s30000",
+      "selected_step": 30000,
+      "sha256": "e87e092483004a61cf1fa51a1e2f821fdb2723448b43463a220d101c0a1930c4"
+    },
+    {
+      "run": "scaled_mse_seed2_s30000",
+      "selected_step": 30000,
+      "sha256": "8b03c90ee48f18001a6f936f6cbb0d7543407cd58c255937bc3b3a217c2b335c"
+    },
+    {
+      "run": "raw_mse_seed0_s30000",
+      "selected_step": 20000,
+      "sha256": "d00172ad6674fefa98afa44c3da9b5b4ec08cfced9d24e89ee6994d90fd40725"
+    },
+    {
+      "run": "raw_mse_seed1_s30000",
+      "selected_step": 20000,
+      "sha256": "bf3e281d98a00e0b2410c68bfbc27b961b2c323d63643328b14672350bd23c00"
+    },
+    {
+      "run": "raw_mse_seed2_s30000",
+      "selected_step": 20000,
+      "sha256": "6de7533a2e0608dc20bae6fcb89646ad716480e451c6d7ec2bef35606dcb1054"
+    },
+    {
+      "run": "raw_likelihood_seed0_s30000",
+      "selected_step": 10000,
+      "sha256": "16bc22b0561258646a655d023c26542796d8651ba19dc0fac4c196a0af092b95"
+    },
+    {
+      "run": "raw_likelihood_seed1_s30000",
+      "selected_step": 10000,
+      "sha256": "d6bb5580b902d92637cd4352d91790528dd340d03c8b244f9bde5586674e9ebb"
+    },
+    {
+      "run": "raw_likelihood_seed2_s30000",
+      "selected_step": 30000,
+      "sha256": "ce180ac00c60ff95965151a36f9dee0904066b1f408ee0d79dfe4c2c07baff2b"
+    },
+    {
+      "run": "raw_likelihood_safety_seed0_s30000",
+      "selected_step": 10000,
+      "sha256": "4643f467be2fbe85d01f9a64d5b1e85020522d79972b4d6393e452e2e1021ee4"
+    },
+    {
+      "run": "raw_likelihood_safety_seed1_s30000",
+      "selected_step": 20000,
+      "sha256": "e7e1194ad18e2c8275fe38049cfa111f83975c8f186718bc96e26d27cc28880c"
+    },
+    {
+      "run": "raw_likelihood_safety_seed2_s30000",
+      "selected_step": 30000,
+      "sha256": "9e82287287e3b8ac8c1d1cd9a2f74876eebfb90a54b043fe02301c59ff0b46b5"
+    }
+  ],
+  "weights_in_git": false
+}

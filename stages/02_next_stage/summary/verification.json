@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "main_runs": 12,
+  "checks": [
+    {
+      "run": "bc_acceleration_acceleration_seed0_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 9671,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "bc_acceleration_acceleration_seed1_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 9516,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "bc_acceleration_acceleration_seed2_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 9705,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "bc_speed_speed_seed0_s30000",
+      "step": 30000,
+      "vehicles": 103,
+      "frames": 8503,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "bc_speed_speed_seed1_s30000",
+      "step": 30000,
+      "vehicles": 103,
+      "frames": 8339,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "bc_speed_speed_seed2_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 8451,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "cql_cal_acceleration_acceleration_seed0_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 6911,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "cql_cal_acceleration_acceleration_seed1_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 7131,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "cql_cal_acceleration_acceleration_seed2_s30000",
+      "step": 30000,
+      "vehicles": 103,
+      "frames": 9315,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "cql_cal_speed_speed_seed0_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 8050,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "cql_cal_speed_speed_seed1_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 7345,
+      "dashboard_compatible": true
+    },
+    {
+      "run": "cql_cal_speed_speed_seed2_s30000",
+      "step": 10000,
+      "vehicles": 103,
+      "frames": 7964,
+      "dashboard_compatible": true
+    }
+  ]
+}
