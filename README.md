@@ -15,7 +15,7 @@
 | 阶段 | 工作范围 | 状态 | 入口 |
 |---|---|---|---|
 | 01 | BC/CQL 离线基线、数据审计、Python 回放评估、可视化 | 已有实验，固定保存 | [第一阶段](stages/01_offline_baseline/README.md) |
-| 02 | 下一阶段，研究问题和方法待确定 | 预留，尚未实施 | [第二阶段](stages/02_next_stage/README.md) |
+| 02 | 控制接口修正、BC/CQL 变体、统一预算多种子比较 | 实验记录与结果分析 | [第二阶段](stages/02_next_stage/README.md) |
 | 03 | 后续阶段，研究问题和方法待确定 | 预留，尚未实施 | [第三阶段](stages/03_next_stage/README.md) |
 
 阶段计划见 [ROADMAP](docs/ROADMAP.md)。后续改进使用新目录和新实验编号，保留本阶段的原始记录。
@@ -79,7 +79,7 @@ human-guided-driving-rl/
 ├── docs/                        运行、数据、结果、协议、阶段规划
 ├── stages/
 │   ├── 01_offline_baseline/      当前可运行工程
-│   ├── 02_next_stage/           第二阶段预留
+│   ├── 02_next_stage/           控制接口与离线策略对照
 │   └── 03_next_stage/           第三阶段预留
 ├── scripts/                     数据模型恢复、仓库完整性检查
 ├── tests/                       发布包恢复的边界检查

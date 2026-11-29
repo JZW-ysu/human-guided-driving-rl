@@ -1,0 +1,65 @@
+{
+  "local_checkpoints": [
+    {
+      "run": "bc_acceleration_acceleration_seed0_s30000",
+      "selected_step": 10000,
+      "sha256": "3638321f45121ed083b1f6919a6d1bb8b34a8f49a9523e69ce85b0bee31621a5"
+    },
+    {
+      "run": "bc_acceleration_acceleration_seed1_s30000",
+      "selected_step": 10000,
+      "sha256": "ad6e9d64cadf8b8c680e80dfb524c0931d07db3ff2e8e3dd5c3bbb42057737de"
+    },
+    {
+      "run": "bc_acceleration_acceleration_seed2_s30000",
+      "selected_step": 10000,
+      "sha256": "94d54b52ee7c7cbafc16a87cda981009248150138b51612ec4995a779ae23251"
+    },
+    {
+      "run": "bc_speed_speed_seed0_s30000",
+      "selected_step": 30000,
+      "sha256": "0a399ddc0ef56aaacf302aabc378c366a5af8c1e4f42000c3f677aff1676bff3"
+    },
+    {
+      "run": "bc_speed_speed_seed1_s30000",
+      "selected_step": 30000,
+      "sha256": "6fd04ea190a3d51f13aaf8d9d062dfe76ac9032d10c273e23daf89906f7aca65"
+    },
+    {
+      "run": "bc_speed_speed_seed2_s30000",
+      "selected_step": 10000,
+      "sha256": "ce7ec74f0d17cd6ed974e2fbd507d3929e760ba1a8812233f01f9c27b62301a2"
+    },
+    {
+      "run": "cql_cal_acceleration_acceleration_seed0_s30000",
+      "selected_step": 10000,
+      "sha256": "9991a20a31f565bd24a7dadb2899bd71d597db6d5fe4c264c29a2aef9fbce0c8"
+    },
+    {
+      "run": "cql_cal_acceleration_acceleration_seed1_s30000",
+      "selected_step": 10000,
+      "sha256": "47dd89178511afdcc7d548f143c5ddee96fd7e62960983cabfca9462338b54b7"
+    },
+    {
+      "run": "cql_cal_acceleration_acceleration_seed2_s30000",
+      "selected_step": 30000,
+      "sha256": "27e57d114d0d873debe74cecce73826096cd7b716517811a24251f44db63183d"
+    },
+    {
+      "run": "cql_cal_speed_speed_seed0_s30000",
+      "selected_step": 10000,
+      "sha256": "7ae8dfe82c324930d939d79c45b2bf3257ac00df4246a7d15849df097e3b713d"
+    },
+    {
+      "run": "cql_cal_speed_speed_seed1_s30000",
+      "selected_step": 10000,
+      "sha256": "f0d005bac7e447df19d31e6510cc9a245575d7d46b8823f58284c6f29a4bcd7c"
+    },
+    {
+      "run": "cql_cal_speed_speed_seed2_s30000",
+      "selected_step": 10000,
+      "sha256": "5f2ae9b78bb99264ed02e49897bf2fc14e3bae82a268e245fee80c74526c8503"
+    }
+  ],
+  "weights_in_git": false
+}

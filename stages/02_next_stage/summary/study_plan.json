@@ -1,0 +1,79 @@
+{
+  "steps": 30000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "workers": 2,
+  "jobs": [
+    [
+      "bc",
+      "speed",
+      0
+    ],
+    [
+      "bc",
+      "acceleration",
+      0
+    ],
+    [
+      "cql",
+      "speed",
+      0
+    ],
+    [
+      "cql",
+      "acceleration",
+      0
+    ],
+    [
+      "bc",
+      "speed",
+      1
+    ],
+    [
+      "bc",
+      "acceleration",
+      1
+    ],
+    [
+      "cql",
+      "speed",
+      1
+    ],
+    [
+      "cql",
+      "acceleration",
+      1
+    ],
+    [
+      "bc",
+      "speed",
+      2
+    ],
+    [
+      "bc",
+      "acceleration",
+      2
+    ],
+    [
+      "cql",
+      "speed",
+      2
+    ],
+    [
+      "cql",
+      "acceleration",
+      2
+    ]
+  ],
+  "split": "same train/validation/test vehicles as stage 1",
+  "model_selection": "validation only",
+  "test_policy": "evaluate every completed 30k configuration, including failures; never choose configurations from test results",
+  "independent_factors": [
+    "policy family BC versus CQL+BC",
+    "target speed with uncapped PID versus direct acceleration"
+  ],
+  "algorithm_bundle": "train normalization, drop reference-position errors, add previous acceleration, residual deterministic policy; CQL additionally gets reference alpha objective, full TD MSE, BC warm-up and anchor"
+}
