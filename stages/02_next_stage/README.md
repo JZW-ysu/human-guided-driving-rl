@@ -49,6 +49,10 @@
 
 ## 文件与核验
 
+第二轮集中检查 CQL 的 Q 缩放、完整动作分布约束以及安全奖励，使用相同直接加速度接口开展四组、每组三种子的对照。公式、依据、边界与命令见 [CQL 更新与安全奖励设计](CQL_REWARD_STUDY.md)。第二轮保存在 `results/cql_safety_followup_2026_11_29`，不覆盖第一轮结果。
+
+全部 12 次第二轮实验已完成；[第二轮结果与诊断](summary/cql_reward_followup/README.md) 保留所有配置。取消 Q 缩放后到达率由 43.0% 提高到 48.9%，平均碰撞率仍为 44.0%；本轮风险奖励未带来进一步整体改善。
+
 | 文件 | 用途 |
 |---|---|
 | `experiment.py` | 数据接口、BC/CQL、控制器、训练与批量评估 |
@@ -57,6 +61,10 @@
 | `test_experiment.py` | 数据隔离、单位、门控与更新检查 |
 | `diagnose_policy.py` | 训练状态上的均值动作与采样动作诊断 |
 | `verify_outputs.py` | 检查模型哈希、完整逐帧记录与回放兼容性 |
+| `cql_followup.py` / `run_followup.py` | 第二轮 CQL 更新对照及并行训练测试队列 |
+| `safety_reward.py` | 观测几何风险、舒适性奖励及标签审计 |
+| `analyze_followup.py` / `replay_risk.py` | 三种子汇总、源代码一致性核验与逐车风险暴露 |
+| `test_followup.py` | 动作密度、随机状态隔离、风险几何和更新检查 |
 | `results/week_2026_11_29/` | 本地权重、日志及逐车逐帧结果 |
 
 每次训练保留配置、日志、最终和验证选中的权重、`selection.json` 与 `evaluations/`。`comparison.csv` 为主对照，`all_results.csv` 同时包含短预算及失败试跑。

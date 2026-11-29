@@ -1,0 +1,97 @@
+{
+  "splits": [
+    {
+      "split": "train",
+      "rows": 75764,
+      "negative_reward_rows": 4679,
+      "overlap_rows": 0,
+      "ttc_below_4s_rows": 3099,
+      "ttc_below_2s_rows": 179,
+      "ttc_quantiles": [
+        0.8196103000657525,
+        4.835573369121229,
+        7.146742123254273,
+        11.565893015306877,
+        1068.3188519282055
+      ],
+      "reward_quantiles": [
+        -1.5738276243209839,
+        -0.20001385986804962,
+        0.11325886100530624,
+        0.405722641944885,
+        0.4977206885814667
+      ],
+      "term_means": {
+        "progress": 0.1580447405576706,
+        "ttc": -0.0058294462974299265,
+        "headway": -0.015638814607562147,
+        "acceleration": -0.0009665484540164471,
+        "jerk": -0.0038816395681351423,
+        "overlap": 0.0
+      }
+    },
+    {
+      "split": "validation",
+      "rows": 15934,
+      "negative_reward_rows": 1185,
+      "overlap_rows": 0,
+      "ttc_below_4s_rows": 774,
+      "ttc_below_2s_rows": 11,
+      "ttc_quantiles": [
+        1.8713416543912065,
+        4.587260846029193,
+        6.753153871693633,
+        10.449780300009747,
+        199.03775632553206
+      ],
+      "reward_quantiles": [
+        -0.6234123110771179,
+        -0.19529558703303337,
+        0.12508829683065414,
+        0.3888454627990723,
+        0.4690174460411072
+      ],
+      "term_means": {
+        "progress": 0.1641177237033844,
+        "ttc": -0.005527792417512086,
+        "headway": -0.01645531347151697,
+        "acceleration": -0.0009610228007659316,
+        "jerk": -0.004049325827509165,
+        "overlap": 0.0
+      }
+    },
+    {
+      "split": "test",
+      "rows": 16613,
+      "negative_reward_rows": 1228,
+      "overlap_rows": 0,
+      "ttc_below_4s_rows": 782,
+      "ttc_below_2s_rows": 11,
+      "ttc_quantiles": [
+        1.7954917556934993,
+        4.492840604728931,
+        7.304282991892236,
+        12.348639951472611,
+        297.6947675826084
+      ],
+      "reward_quantiles": [
+        -0.6341226696968079,
+        -0.1949380373954773,
+        0.10490084439516068,
+        0.38700795173645036,
+        0.4114035665988922
+      ],
+      "term_means": {
+        "progress": 0.15854717791080475,
+        "ttc": -0.005520876161839392,
+        "headway": -0.017510874040611486,
+        "acceleration": -0.0009519691811874509,
+        "jerk": -0.0038723014295101166,
+        "overlap": 0.0
+      }
+    }
+  ],
+  "synthetic_transitions": 0,
+  "ground_truth_crash_labels_available": false,
+  "overlap_interpretation": "rectangle overlap in observed states; not independently verified real accidents"
+}

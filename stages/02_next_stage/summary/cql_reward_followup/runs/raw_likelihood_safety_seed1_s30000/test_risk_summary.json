@@ -1,0 +1,9 @@
+{
+  "ttc_below_2s_fraction": 0.1331740634346366,
+  "mean_ttc_risk": 0.08625344969479509,
+  "mean_headway_risk": 0.10109877884265212,
+  "aggregation": "unweighted mean over vehicles with preterminal observations; collision terminal frame excluded",
+  "risk_scope": "five observed neighbours; constant-velocity proxy, not collision probability",
+  "vehicles": 103,
+  "zero_preterminal_observation_vehicles": 0
+}
