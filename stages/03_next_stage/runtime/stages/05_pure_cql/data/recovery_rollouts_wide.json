@@ -1,0 +1,35 @@
+{
+  "collector": "offline-trained neural BC plus fixed AR(0.8) noise",
+  "checkpoint": "results/recovery_bc_s0/best.pt",
+  "checkpoint_sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70",
+  "seed": 20261203,
+  "source_codes": {
+    "0": "real human",
+    "2": "fixed neural BC rollout"
+  },
+  "outcomes": [
+    {
+      "noise_sigma": 0.0,
+      "success": 320,
+      "collision": 55,
+      "timeout": 103
+    },
+    {
+      "noise_sigma": 0.5,
+      "success": 272,
+      "collision": 102,
+      "timeout": 104
+    },
+    {
+      "noise_sigma": 1.0,
+      "success": 208,
+      "collision": 175,
+      "timeout": 95
+    }
+  ],
+  "human_rows": 75764,
+  "synthetic_rows": 176216,
+  "synthetic_collisions": 332,
+  "train_vehicles": 478,
+  "dataset_sha256": "2802bfea4cdf6d0b814d911b34d4fdd0121ff6ac1b4950fba660de5d8cf1e0d6"
+}

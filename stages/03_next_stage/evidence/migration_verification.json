@@ -1,0 +1,50 @@
+{
+  "date": "2026-12-06",
+  "kind": "migration verification, not retraining",
+  "environment": {
+    "python": "3.10.9",
+    "numpy": "1.23.5",
+    "pandas": "1.5.3",
+    "torch": "2.5.1+cu121"
+  },
+  "model_sha256": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265",
+  "frozen_inference_samples_exact": 256,
+  "contract_tests_passed": 2,
+  "seed1_test_metrics": {
+    "episodes": 103,
+    "success_count": 64,
+    "collision_count": 26,
+    "timeout_count": 13,
+    "success_rate": 0.6213592233009708,
+    "collision_rate": 0.2524271844660194,
+    "timeout_rate": 0.1262135922330097,
+    "mean_return": 28.460961951712193,
+    "mean_speed_mps": 11.50682358821883,
+    "mean_ade_m": 2.036104187996884,
+    "mean_fde_m": 4.770653403014827,
+    "mean_abs_acc_mps2": 0.3321485059097679,
+    "initially_overlapping_episodes": 0,
+    "mean_abs_jerk_mps3": 0.4181172416368315
+  },
+  "test_comparison": {
+    "rows": 103,
+    "vehicle_outcomes_and_steps_exact": true,
+    "max_common_numeric_abs_difference": 4.68070027181966e-13,
+    "extra_reference_columns": [
+      "distance_to_goal_m",
+      "end_speed_mps",
+      "logged_speed_at_end_mps",
+      "mean_abs_command_acc_mps2",
+      "mean_abs_command_jerk_mps3",
+      "mean_abs_actual_acc_mps2",
+      "mean_abs_actual_jerk_mps3",
+      "other_id",
+      "other_forward_m",
+      "other_left_m",
+      "other_speed_mps",
+      "relative_heading_rad"
+    ],
+    "note": "The frozen evidence uses enriched trace diagnostics; run.py evaluate outputs core columns."
+  },
+  "training_executed": false
+}

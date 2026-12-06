@@ -1,0 +1,8 @@
+{
+  "neighbors": 10,
+  "radius": 80.0,
+  "back": 40.0,
+  "dim": 94,
+  "encoding": "physical current ego and traffic state only",
+  "rows": 75764
+}

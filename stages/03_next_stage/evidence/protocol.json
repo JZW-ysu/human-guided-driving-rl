@@ -1,0 +1,26 @@
+{
+  "started_beijing": "2026-12-02 22:26",
+  "optimization_cutoff_beijing": "2026-12-03 05:00",
+  "delivery_deadline_beijing": "2026-12-03 07:00",
+  "main_algorithm": "continuous CQL, neural actor directly outputs physical acceleration",
+  "policy_exclusions": [
+    "IDM",
+    "rule-based control",
+    "deadline",
+    "remaining real route length",
+    "candidate risk scores"
+  ],
+  "train_vehicles": 478,
+  "validation_vehicles": 103,
+  "test_vehicles": 103,
+  "external_test_vehicles": 74,
+  "targets": {
+    "collision_rate_lt": 0.1,
+    "timeout_rate_lt": 0.2,
+    "success_rate_gt": 0.8
+  },
+  "selection": "Validation only. Feasible candidates first, then minimize normalized threshold violation, then maximize success and minimize collisions. Report three fixed seeds and all exploratory validation candidates. Lock hashes before held-out tests.",
+  "data": "Start from only recorded human train transitions. Any augmentation must be explicitly justified, source tagged and frozen before optimization.",
+  "report": "Primary historical Chinese split and secondary US shift shown separately. Neither is new unseen research data.",
+  "initial_trials": "BC 10000 warmup updates; CQL for 20000 after warmup; entropy .005, conservative weights .5 and5; network 128, batch256. A BC comparator continues 30000 updates."
+}

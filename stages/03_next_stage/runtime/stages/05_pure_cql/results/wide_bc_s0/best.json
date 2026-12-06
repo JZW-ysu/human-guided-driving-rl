@@ -1,0 +1,19 @@
+{
+  "step": 50000,
+  "metrics": {
+    "episodes": 103,
+    "success_count": 62,
+    "collision_count": 23,
+    "timeout_count": 18,
+    "success_rate": 0.6019417475728155,
+    "collision_rate": 0.22330097087378642,
+    "timeout_rate": 0.17475728155339806,
+    "mean_return": 29.850593992858972,
+    "mean_speed_mps": 10.967378924251324,
+    "mean_ade_m": 2.128994228931239,
+    "mean_fde_m": 5.193731184569127,
+    "mean_abs_acc_mps2": 0.30275194538971517,
+    "initially_overlapping_episodes": 0,
+    "mean_abs_jerk_mps3": 0.4113726257420359
+  }
+}

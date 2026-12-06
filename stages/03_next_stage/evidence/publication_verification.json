@@ -1,0 +1,77 @@
+{
+  "utc": "2026-12-06T00:09:29.794167+00:00",
+  "purpose": "Clean publication verification; no new model training or selection",
+  "python": "3.12.14",
+  "torch": "2.5.1+cpu",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "provenance_files_verified": 160,
+  "fixed_checkpoint_hashes_verified": true,
+  "deployment_exact_probe_count": 256,
+  "unit_tests_passed": 2,
+  "datasets": {
+    "human_wide": {
+      "rows": 75764,
+      "obs_dim": 94,
+      "only_training_vehicles": true,
+      "source_counts": {
+        "0": 75764
+      }
+    },
+    "recovery_wide": {
+      "rows": 132157,
+      "obs_dim": 94,
+      "only_training_vehicles": true
+    },
+    "recovery_rollouts_wide": {
+      "rows": 251980,
+      "obs_dim": 94,
+      "only_training_vehicles": true,
+      "source_counts": {
+        "0": 75764,
+        "2": 176216
+      }
+    }
+  },
+  "split_vehicle_counts": {
+    "train": 478,
+    "validation": 103,
+    "test": 103
+  },
+  "validation_seed1": {
+    "episodes": 103,
+    "success_count": 84,
+    "collision_count": 9,
+    "timeout_count": 10,
+    "success_rate": 0.8155339805825242,
+    "collision_rate": 0.08737864077669903,
+    "timeout_rate": 0.0970873786407767,
+    "mean_return": 56.08169672430697,
+    "mean_speed_mps": 11.159943164239236,
+    "mean_ade_m": 1.9895713961968555,
+    "mean_fde_m": 4.338738006886232,
+    "mean_abs_acc_mps2": 0.3167416911188843,
+    "initially_overlapping_episodes": 0,
+    "mean_abs_jerk_mps3": 0.43694308277406185
+  },
+  "test_seed1": {
+    "episodes": 103,
+    "success_count": 64,
+    "collision_count": 26,
+    "timeout_count": 13,
+    "success_rate": 0.6213592233009708,
+    "collision_rate": 0.2524271844660194,
+    "timeout_rate": 0.1262135922330097,
+    "mean_return": 28.460961951712193,
+    "mean_speed_mps": 11.50682358821883,
+    "mean_ade_m": 2.036104187996884,
+    "mean_fde_m": 4.770653403014823,
+    "mean_abs_acc_mps2": 0.33214850590976797,
+    "initially_overlapping_episodes": 0,
+    "mean_abs_jerk_mps3": 0.41811724163683106
+  },
+  "test_episode_shared_columns_match": true,
+  "training": "Locked reproduction command resolves and input hashes pass; previous 16000-step reproducibility receipt retained",
+  "delivery": "Complete local project ZIP; no GitHub upload",
+  "package_entry": "Local-only commands; all data bundled; no release download dependency"
+}

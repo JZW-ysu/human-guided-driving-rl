@@ -1,0 +1,38 @@
+{
+  "utc": "2026-12-02T20:57:02.730694+00:00",
+  "seed": 1,
+  "steps": 16000,
+  "selected_step": 6000,
+  "source": "results\\dense_anchor6_s1",
+  "fresh_run": "verification\\reproduced_seed1",
+  "bit_identical_learning_state": {
+    "best.pt": {
+      "actor": true,
+      "critics": true,
+      "target": true,
+      "actor_optimizer": true,
+      "critic_optimizer": true,
+      "rng_state": true
+    },
+    "last.pt": {
+      "actor": true,
+      "critics": true,
+      "target": true,
+      "actor_optimizer": true,
+      "critic_optimizer": true,
+      "rng_state": true
+    }
+  },
+  "all_validation_checkpoints_identical": true,
+  "test_used": false,
+  "selection_changed": false,
+  "note": "Verification rerun of an already locked model, not another candidate or independent seed.",
+  "files_sha256": {
+    "results\\dense_anchor6_s1\\best.pt": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265",
+    "results\\dense_anchor6_s1\\last.pt": "9e32c75f53666350b9eb4dddddaa6a78a8177ce82b895e2afb271426049b580a",
+    "results\\dense_anchor6_s1\\validation.json": "5c39edbefb16ba519c9dd8d8d5082bf29fd5b5cbfdb82b476e4319175c64c5d5",
+    "verification\\reproduced_seed1\\best.pt": "18ea216cad6c16c7f8d0b7b2a866c77323022607cda2cc4b68e21c2b8ec79b88",
+    "verification\\reproduced_seed1\\last.pt": "f20161ee42b5abb351ce9899d3574f54f3aca5009208c86e6c48827692cb4de4",
+    "verification\\reproduced_seed1\\validation.json": "5c39edbefb16ba519c9dd8d8d5082bf29fd5b5cbfdb82b476e4319175c64c5d5"
+  }
+}

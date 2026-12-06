@@ -1,0 +1,191 @@
+[
+  {
+    "id": "CQL",
+    "authors": "Kumar, A., Zhou, A., Tucker, G., and Levine, S.",
+    "year": 2020,
+    "title": "Conservative Q-Learning for Offline Reinforcement Learning",
+    "venue": "NeurIPS 2020",
+    "url": "https://arxiv.org/abs/2006.04779",
+    "use": "连续双Q估值、分布外动作保守惩罚；不提供碰撞概率保证。"
+  },
+  {
+    "id": "CQL_CODE",
+    "authors": "Aviral Kumar et al.",
+    "year": 2020,
+    "title": "CQL author implementation, d4rl/rlkit/torch/sac/cql.py",
+    "venue": "GitHub",
+    "url": "https://github.com/aviralkumar2907/CQL/blob/master/d4rl/rlkit/torch/sac/cql.py",
+    "use": "当前策略、后继策略与均匀动作的积分提议采样和密度校正。"
+  },
+  {
+    "id": "CORL",
+    "authors": "CORL contributors",
+    "year": 2026,
+    "title": "CORL continuous CQL implementation",
+    "venue": "GitHub, accessed 2026-12-02",
+    "url": "https://github.com/tinkoff-ai/CORL/blob/main/algorithms/offline/cql.py",
+    "use": "核对BC预热、Critic并行学习、动作对数概率、学习率和网络更新。"
+  },
+  {
+    "id": "AD4RL",
+    "authors": "Lee, D., Eom, C., and Kwon, M.",
+    "year": 2024,
+    "title": "AD4RL: Autonomous Driving Benchmarks for Offline Reinforcement Learning with Value-based Dataset",
+    "venue": "ICRA 2024",
+    "url": "https://arxiv.org/abs/2404.02429",
+    "use": "局部交通状态、连续纵向加速度、安全和效率奖励。"
+  },
+  {
+    "id": "WAYMO",
+    "authors": "Guillen-Perez, A.",
+    "year": 2025,
+    "title": "From Imitation to Optimization: A Comparative Study of Offline Learning for Autonomous Driving",
+    "venue": "arXiv preprint, v1",
+    "url": "https://arxiv.org/abs/2508.07029",
+    "use": "结构化车辆/地图编码和注意力网络，选择与本任务观测限制相容的部分；不照搬路线终点信息。"
+  },
+  {
+    "id": "WAYMO_CODE",
+    "authors": "Guillen-Perez, A.",
+    "year": 2025,
+    "title": "WaymoOfflineRL",
+    "venue": "GitHub",
+    "url": "https://github.com/AntonioAlgaida/WaymoOfflineRL",
+    "use": "参考模块化观测和离线训练工程组织，未复现其Waymo性能。"
+  },
+  {
+    "id": "BC_DATA",
+    "authors": "Noguchi, C., and Yamamoto, T.",
+    "year": 2026,
+    "title": "Pseudo-Expert Regularized Offline RL for End-to-End Autonomous Driving in Photorealistic Closed-Loop Environments",
+    "venue": "CVPR Findings 2026, arXiv v2",
+    "url": "https://arxiv.org/abs/2512.18662v2",
+    "use": "预先采集噪声模仿策略的固定仿真数据，以及专家正则对照。其离散轨迹算法并非本项目CQL。"
+  },
+  {
+    "id": "CTRL",
+    "authors": "Rowe et al.",
+    "year": 2025,
+    "title": "CtRL-Sim: Reactive and Controllable Driving Agents with Offline Reinforcement Learning",
+    "venue": "Proceedings of CoRL 2024, PMLR 270",
+    "url": "https://proceedings.mlr.press/v270/rowe25a.html",
+    "use": "物理仿真扩充离线驾驶数据的研究背景；本工程没有采用其回报条件化模型。"
+  },
+  {
+    "id": "COMBO",
+    "authors": "Yu et al.",
+    "year": 2021,
+    "title": "COMBO: Conservative Offline Model-Based Policy Optimization",
+    "venue": "NeurIPS 2021",
+    "url": "https://arxiv.org/abs/2102.08363",
+    "use": "模型短轨迹扩充的概念依据。本项目用既有回放物理，属于工程扩充，不是COMBO复现。"
+  },
+  {
+    "id": "CAUSAL",
+    "authors": "de Haan, P., Jayaraman, D., and Levine, S.",
+    "year": 2019,
+    "title": "Causal Confusion in Imitation Learning",
+    "venue": "NeurIPS 2019",
+    "url": "https://arxiv.org/abs/1905.11979",
+    "use": "前一动作相关特征可能形成模仿捷径。只用于提出消融假设，不把相关性当因果证明。"
+  },
+  {
+    "id": "TD3BC",
+    "authors": "Fujimoto, S., and Gu, S. S.",
+    "year": 2021,
+    "title": "A Minimalist Approach to Offline Reinforcement Learning",
+    "venue": "NeurIPS 2021",
+    "url": "https://arxiv.org/abs/2106.06860",
+    "use": "行为约束与基于Q量级的策略损失缩放。加入CQL时明确命名CQL+BC工程变体。"
+  },
+  {
+    "id": "TD3BC_CODE",
+    "authors": "Fujimoto, S.",
+    "year": 2021,
+    "title": "TD3_BC author implementation",
+    "venue": "GitHub",
+    "url": "https://github.com/sfujim/TD3_BC",
+    "use": "核对lambda=alpha/mean(abs(Q))的实现。"
+  },
+  {
+    "id": "HIGHWAY",
+    "authors": "Farama Foundation",
+    "year": 2026,
+    "title": "HighwayEnv documentation: Rewards",
+    "venue": "Official documentation, accessed 2026-12-02",
+    "url": "https://highway-env.farama.org/main/rewards/",
+    "use": "解释持续负回报可能鼓励提前终止，以及非负奖励对照的依据。"
+  },
+  {
+    "id": "VELOCITY",
+    "authors": "Zhu et al.",
+    "year": 2020,
+    "title": "Human-like autonomous car-following model with deep reinforcement learning",
+    "venue": "Transportation Research Part C, 117, 102662",
+    "url": "https://doi.org/10.1016/j.trc.2020.102662",
+    "use": "TTC、时距和jerk用于安全/舒适评价。该研究为在线RL，不是本项目离线CQL的性能证据。"
+  },
+  {
+    "id": "NAF",
+    "authors": "Gu, S., Lillicrap, T., Sutskever, I., and Levine, S.",
+    "year": 2016,
+    "title": "Continuous Deep Q-Learning with Model-based Acceleration",
+    "venue": "ICML 2016",
+    "url": "https://proceedings.mlr.press/v48/gu16.html",
+    "use": "二次优势函数结构的探索性对照，单独标记NAF-CQL。"
+  },
+  {
+    "id": "MAP_CODE",
+    "authors": "INTERACTION dataset contributors",
+    "year": 2026,
+    "title": "map_vis_without_lanelet.py",
+    "venue": "Official GitHub, accessed 2026-12-02",
+    "url": "https://github.com/interaction-dataset/interaction-dataset/blob/master/python/utils/map_vis_without_lanelet.py",
+    "use": "地图UTM坐标变换及原点核查。"
+  },
+  {
+    "id": "ICDP",
+    "authors": "Selim, M., Cipriani, C., and Johansson, K. H.",
+    "year": 2026,
+    "title": "Beyond Policy Support: Interaction Constrained Offline Reinforcement Learning for Autonomous Driving",
+    "venue": "arXiv preprint, v1, Appendix B.4",
+    "url": "https://arxiv.org/html/2610.09763v1",
+    "use": "多车交互分布偏移的局限，以及仅用于Actor监督的恢复样本思路；未采用其扩散策略、候选筛选或交互密度比模型。"
+  },
+  {
+    "id": "PRETRAIN",
+    "authors": "Jelley, A., McInroe, T., Devlin, S., and Storkey, A.",
+    "year": 2025,
+    "title": "Efficient Offline Reinforcement Learning: First Imitate, then Improve",
+    "venue": "arXiv preprint, v2",
+    "url": "https://arxiv.org/html/2406.13376v2",
+    "use": "审阅策略与价值预训练的稳定性问题。未采用其完整蒙特卡洛价值预训练，因本项目普通日志末尾是截断而非真实终止。"
+  },
+  {
+    "id": "DATA",
+    "authors": "Zhan, W., Sun, L., Wang, D., et al.",
+    "year": 2019,
+    "title": "INTERACTION Dataset: An INTERnational, Adversarial and Cooperative moTION Dataset in Interactive Driving Scenarios with Semantic Maps",
+    "venue": "arXiv:1910.03088",
+    "url": "https://arxiv.org/abs/1910.03088",
+    "use": "公开轨迹与语义地图的原始数据集来源。本报告车辆数与转移数来自所用文件审计，并非整套数据集总量。"
+  },
+  {
+    "id": "SELFBC",
+    "authors": "Liu, S., Bai, C., Guo, Z., Zhang, H., Sharma, G., and Liu, Y.",
+    "year": 2024,
+    "title": "SelfBC: Self Behavior Cloning for Offline Reinforcement Learning",
+    "venue": "ECAI 2024, pp. 2306–2313",
+    "url": "https://arxiv.org/html/2408.02165v1",
+    "use": "参考其 Expected BC 与参考策略约束分析，增加冻结预训练神经策略约束的工程消融；未实现动态 EMA、TD3+SelfBC 或其单调改进保证。"
+  },
+  {
+    "id": "DATA_ARCHIVE",
+    "authors": "INTERACTION dataset maintainers",
+    "year": 2026,
+    "title": "Official INTERACTION Dataset archive and dataset card",
+    "venue": "Hugging Face official dataset repository",
+    "url": "https://huggingface.co/datasets/INTERACTION-dataset/INTERACTION-dataset",
+    "use": "官方完整轨迹包与来源核查。数据卡标注 CC BY 4.0；本轮只准入中国录制 001、002，000 与原片段重复而排除。"
+  }
+]
