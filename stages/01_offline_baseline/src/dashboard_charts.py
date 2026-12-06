@@ -36,6 +36,17 @@ def evaluation_curve(runs,split,field):
     from .dashboard_data import read_json
     fig=go.Figure()
     for run in runs:
+        if split=='validation' and run['config'].get('dashboard_stage')==3:
+            df=run['validation']
+            if not df.empty and field in df:
+                color=COLORS['bc'] if run['config']['algorithm']=='bc' else ['#d17a24','#8b5cf6','#1d8d9a'][int(run['config']['seed'])%3]
+                fig.add_trace(go.Scatter(x=df.step,y=df[field],mode='lines+markers',name=run['name'],line=dict(color=color)))
+                selected=run['config']['selected_step']
+                point=df[df.step==selected]
+                if not point.empty:
+                    fig.add_trace(go.Scatter(x=point.step,y=point[field],mode='markers',
+                        marker=dict(symbol='star',size=14,color=color),showlegend=False,name=run['name']+' · 选定模型'))
+            continue
         items=[e for e in run['evaluations'] if e.split==split]
         rows=[read_json(e.metrics_path) for e in items]
         if not rows:
@@ -45,6 +56,8 @@ def evaluation_curve(runs,split,field):
             dash=['solid','dash','dot'][int(run['config']['seed'])%3]),
             hovertemplate='%{y:.3f}<extra>%{fullData.name}</extra>'))
     style(fig,270)
+    if any(r['config'].get('dashboard_stage')==3 for r in runs):
+        fig.update_layout(height=320,margin=dict(l=45,r=15,t=65,b=45),legend=dict(y=1.32))
     fig.update_xaxes(title='评估所用模型的训练步数')
     if field.endswith('_rate'):
         fig.update_yaxes(tickformat='.0%',range=[0,1])
@@ -115,5 +128,5 @@ def replay_curve(replay,step,field):
     fig.add_vline(x=step/10,line_dash='dot',line_color='#8995a8')
     style(fig,245)
     fig.update_xaxes(title='回放时间 / s')
-    fig.update_yaxes(title='m/s' if field=='speed' else 'm',rangemode='tozero')
+    fig.update_yaxes(title={'speed':'m/s','acceleration':'m/s²','acceleration_command':'m/s²'}.get(field,'m'),rangemode='tozero')
     return fig

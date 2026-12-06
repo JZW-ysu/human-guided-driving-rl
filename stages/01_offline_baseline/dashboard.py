@@ -67,13 +67,28 @@ with st.sidebar:
     st.title('INTERACTION')
     st.caption('BC / CQL 离线学习实验室')
     page=st.radio('工作区',['训练与评估总览','车辆轨迹回放'],key='page')
-    root_text=st.text_input('实验目录',str(ROOT/'results'),help='可以选择 results，也可以选择一个自定义实验文件夹。')
+    version=st.selectbox('项目版本',['第三版 · 连续加速度 CQL','第一版 · BC/CQL 基线','第二版 · 对照实验','自定义目录'],key='project_version')
+    roots={
+        '第三版 · 连续加速度 CQL':ROOT.parent/'03_next_stage/dashboard_results',
+        '第一版 · BC/CQL 基线':ROOT/'results',
+        '第二版 · 对照实验':ROOT.parent/'02_next_stage/results',
+    }
+    root_text=str(roots[version]) if version in roots else st.text_input('实验目录',str(ROOT/'results'))
     auto=st.checkbox('每 5 秒刷新结果',value=True)
     st.divider()
-    st.caption('训练指标：每 500 步\n\n验证误差：每 5,000 步\n\n闭环评估：每 10,000 步及结束时')
+    if version.startswith('第三版'):
+        st.caption('第三版 CQL：训练日志每 250 步；闭环验证每 1,000 步。回放使用验证集选定模型（6,000 / 7,000 步）。BC 初始化模型选于 30,000 步。')
+    else:
+        st.caption('第一版默认：训练日志每 500 步；开环验证每 5,000 步；新增闭环评估每 10,000 步。各实验以实际保存日志为准。')
     st.caption('只读查看：打开网页不会启动训练、更新权重或重算评估。')
 
 results_root=Path(root_text).expanduser()
+# Widget selections from another catalog must not leak into this one.
+if st.session_state.get('results_root')!=str(results_root):
+    for key in ('overview_runs','replay_runs','replay_vehicle','outcome_filter'):
+        st.session_state.pop(key,None)
+    st.session_state.results_root=str(results_root)
+    pause()
 initial_runs=scan_runs(results_root)
 signature=catalog_signature(initial_runs)
 st.session_state.catalog_signature=signature
@@ -104,11 +119,15 @@ def overview():
         options=list(by_id)
         selected=st.multiselect('选择实验',options,default=options,format_func=lambda k:by_id[k]['name'],key='overview_runs')
         chosen=[by_id[k] for k in selected if k in by_id]
+        stage3=any(r['config'].get('dashboard_stage')==3 for r in chosen)
         c1,c2,c3=st.columns([1,1,2])
         split=c1.selectbox('评估集合',['test','validation'],format_func=lambda x:'测试集（历史最终结果）' if x=='test' else '验证集（定期评估）',key='overview_split')
         smooth=c2.selectbox('曲线平滑',[1,5,10],format_func=lambda n:'原始记录' if n==1 else f'{n} 个记录点移动平均')
-        diagnostic=c3.selectbox('诊断指标',['q_mean','bellman','bc_loss','alpha'],format_func=lambda s:{
-            'q_mean':'CQL · Q 值','bellman':'CQL · Bellman 误差','bc_loss':'BC · 训练损失','alpha':'CQL · 熵系数 α'}[s])
+        diagnostic_labels={'q_mean':'CQL · Q 值','bellman':'CQL · Bellman 误差',
+            'bc_loss':'BC · 训练损失','alpha':'CQL · 熵系数 α','actor_loss':'CQL · 策略损失',
+            'td_mse':'CQL · TD 均方误差','cql_gap':'CQL · 保守项差值','supervised_mse':'CQL · 动作监督误差'}
+        diagnostic=c3.selectbox('诊断指标',['actor_loss','td_mse','cql_gap','supervised_mse'] if stage3 else
+            ['q_mean','bellman','bc_loss','alpha'],format_func=lambda s:diagnostic_labels[s])
         latest=[]
         for run in chosen:
             ev=[e for e in run['evaluations'] if e.split==split]
@@ -123,39 +142,55 @@ def overview():
         cards[2].caption('评估步数见下表；不同步数不视为公平算法比较。')
         left,right=st.columns(2)
         with left,st.container(border=True):
-            st.subheader('验证集速度预测误差')
-            st.caption('MAE / m/s · 对数纵轴 · 每 5,000 步记录')
-            st.plotly_chart(learning_curve(chosen,'target_speed_mae_mps','validation',smooth,True),use_container_width=True,key='validation_plot')
+            if stage3:
+                st.subheader('训练期间的闭环验证')
+                metric=st.selectbox('验证曲线指标',['success_rate','collision_rate','timeout_rate'],
+                    format_func=lambda s:{'success_rate':'到达率','collision_rate':'碰撞率','timeout_rate':'超时率'}[s])
+                st.plotly_chart(evaluation_curve(chosen,'validation',metric),use_container_width=True,key='validation_plot')
+                st.caption('星号为已保存并用于测试的选定模型；曲线上的其他步数只有历史指标，不能切换回放。')
+            else:
+                st.subheader('验证集速度预测误差')
+                st.caption('MAE / m/s · 对数纵轴 · 按实际日志显示')
+                st.plotly_chart(learning_curve(chosen,'target_speed_mae_mps','validation',smooth,True),use_container_width=True,key='validation_plot')
         with right,st.container(border=True):
             algo='bc' if diagnostic=='bc_loss' else 'cql'
             field='loss' if diagnostic=='bc_loss' else diagnostic
-            st.subheader({'q_mean':'CQL 的 Q 值变化','bellman':'CQL 的 Bellman 误差','bc_loss':'BC 的训练损失','alpha':'CQL 的熵系数 α'}[diagnostic])
-            st.caption('训练日志 · 每 500 步记录一组统计')
+            st.subheader(diagnostic_labels[diagnostic])
+            st.caption('第三版 CQL 每 250 步记录；损失变化需结合闭环结果判断。' if stage3 else '按实际保存的训练日志绘制')
             st.plotly_chart(learning_curve([r for r in chosen if r['config']['algorithm']==algo],field,
                             smooth=smooth,log=diagnostic=='bc_loss'),use_container_width=True,key='diagnostic_plot')
+            if stage3:
+                st.caption('前 5,000 步固定策略、更新价值网络；BC 初始化模型没有逐步训练损失日志，保留其已有验证记录。')
         st.subheader('逐次实验结果')
         states={'completed':'已完成','training':'训练中','evaluating':'评估中','evaluation_failed':'评估失败','unknown':'无运行状态记录'}
         table=[]
         for run in chosen:
             match=next(((ev,m) for r,ev,m in latest if r['id']==run['id']),None)
             row={'实验':run['name'],'算法':run['config']['algorithm'].upper(),'种子':run['config']['seed'],
-                 '已记录训练步数':run['step'],'状态':states.get(run['phase'],run['phase'])}
+                 '训练完成/已记录步数':run['step'],'状态':states.get(run['phase'],run['phase'])}
             if match:
                 ev,m=match
                 row.update({'评估模型步数':f'{ev.step:,}','到达率':f'{m["success_rate"]:.1%}',
                     '碰撞率':f'{m["collision_rate"]:.1%}','超时率':f'{m["timeout_rate"]:.1%}',
-                    '平均回报':round(m['mean_return'],2),'速度 MAE (m/s)':round(m['target_speed_mae_mps'],4)})
+                    '平均回报':round(m['mean_return'],2)})
+                if 'target_speed_mae_mps' in m:
+                    row['速度 MAE (m/s)']=round(m['target_speed_mae_mps'],4)
+                if stage3:
+                    row['平均 |加速度| (m/s²)']=round(m['mean_abs_acc_mps2'],3)
+                    row['平均 |加加速度| (m/s³)']=round(m['mean_abs_jerk_mps3'],3)
             else:
                 row['评估模型步数']='等待该集合评估'
             table.append(row)
         st.dataframe(pd.DataFrame(table),use_container_width=True,hide_index=True)
+        if stage3:
+            st.caption('第三版输出加速度（m/s²）；平均回报沿用评估环境记分，不等于训练时的安全奖励。CQL 三个种子共享 BC 初始化模型。')
         for run in chosen:
             if run['evaluation_errors']:
                 st.error(f'{run["name"]} 存在失败的评估，请查看对应 evaluations 目录中的 evaluation.log。')
         with st.expander('查看各评估步数的表现',expanded=False):
             metric=st.selectbox('评估指标',['success_rate','collision_rate','mean_return'],format_func=lambda x:{'success_rate':'到达率','collision_rate':'碰撞率','mean_return':'平均回报'}[x])
             st.plotly_chart(evaluation_curve(chosen,split,metric),use_container_width=True)
-            st.caption('旧实验只保存了最终模型评估，因此只有一个点；后续训练每 10,000 步新增一次。')
+            st.caption('第三版验证曲线使用历史检查点指标，测试仅显示选定模型；旧实验缺失的中间评估不补造。')
         with st.expander('所选实验的训练配置'):
             for run in chosen:
                 st.write(run['name']);st.json(run['config'],expanded=False)
@@ -170,7 +205,8 @@ def replay_page():
         st.info('还没有完整的评估轨迹。定期评估完成后会自动出现在这里。')
         return
     by_id={r['id']:r for r in runs}
-    defaults=[r['id'] for r in runs if r['name'] in ('bc_seed0','cql_seed0')][:2] or [runs[0]['id']]
+    defaults=([r['id'] for r in runs if r['name']=='cql_seed1'] if version.startswith('第三版') else
+              [r['id'] for r in runs if r['name'] in ('bc_seed0','cql_seed0')][:2]) or [runs[0]['id']]
     ids=st.multiselect('回放实验（最多两个）',list(by_id),default=defaults,
                        format_func=lambda k:by_id[k]['name'],max_selections=2,key='replay_runs')
     if not ids:
@@ -209,6 +245,10 @@ def replay_page():
         except (ValueError,OSError) as exc:
             st.error(f'无法回放：{exc}');return
     for model,run in zip(replay['models'],chosen):model['color']=COLORS[run['config']['algorithm']]
+    if len(replay['models'])==2 and replay['models'][0]['color']==replay['models'][1]['color']:
+        replay['models'][1]['color']='#8b5cf6'
+    if all(r['config'].get('dashboard_stage')==3 for r in chosen):
+        st.caption('第三版 · 中国合流场景 · 连续加速度控制；以下为冻结模型重新评估并核对结果后的逐帧记录。')
     identity=(tuple(e.key for _,e in items),vehicle,versions)
     if st.session_state.get('replay_identity')!=identity:
         st.session_state.replay_identity=identity
@@ -276,8 +316,12 @@ def replay_page():
             st.subheader('实际车速')
             st.plotly_chart(replay_curve(replay,frame,'speed'),use_container_width=True,key='speed_replay')
         with r:
-            st.subheader('与真实位置的距离')
-            st.plotly_chart(replay_curve(replay,frame,'displacement_error'),use_container_width=True,key='error_replay')
+            fields=['displacement_error','acceleration']
+            if all('acceleration_command' in m['frames'] for m in replay['models']):
+                fields.append('acceleration_command')
+            field=st.selectbox('回放诊断曲线',fields,format_func=lambda s:{'displacement_error':'与真实位置的距离',
+                'acceleration':'实际加速度','acceleration_command':'模型输出的加速度指令'}[s])
+            st.plotly_chart(replay_curve(replay,frame,field),use_container_width=True,key='error_replay')
     player()
 
 

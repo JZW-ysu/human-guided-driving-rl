@@ -41,8 +41,8 @@
     },
     {
       "path": "dashboard.py",
-      "bytes": 16509,
-      "sha256": "7b75ff63b9cf19e5f13f5cb87c92dcae2e02199f5b8b3b8d97af1456014b7cbd"
+      "bytes": 19964,
+      "sha256": "72a9915a0ca07d5231cd1cca86627a696d111295675deaeefa6d5600fe24ecc1"
     },
     {
       "path": "data/buffer/action.npy",
@@ -481,13 +481,13 @@
     },
     {
       "path": "src/dashboard_charts.py",
-      "bytes": 6364,
-      "sha256": "3e50b7d27b91e9e7d0d371f25a3a3bfddb24eb5a8a40d330c5ecbc51fb59dbe0"
+      "bytes": 7362,
+      "sha256": "d8fcfb728e01e600a752106b5d59375ea3a33cb3bd31772f69c01cc4e737a876"
     },
     {
       "path": "src/dashboard_data.py",
-      "bytes": 7148,
-      "sha256": "b1202c191870acfd8586a0ebd9fa18d03be630b18cb6df473d57c1d07136c61f"
+      "bytes": 7326,
+      "sha256": "ac870ef0c4cb71d9678a3653bae4c524138f560fec9d4000f8d5619b892fc24f"
     },
     {
       "path": "src/data.py",

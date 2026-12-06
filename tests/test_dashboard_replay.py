@@ -18,6 +18,7 @@ class ReplayTests(unittest.TestCase):
         if str(STAGE) not in sys.path:
             sys.path.insert(0, str(STAGE))
         app = AppTest.from_file(str(STAGE / 'dashboard.py'), default_timeout=30).run()
+        app.selectbox(key='project_version').set_value('第一版 · BC/CQL 基线').run()
         app.radio(key='page').set_value('车辆轨迹回放').run()
         app.multiselect(key='replay_runs').set_value([str(STAGE / 'results' / run)]).run()
         app.selectbox(key='replay_vehicle').set_value(vehicle).run()
