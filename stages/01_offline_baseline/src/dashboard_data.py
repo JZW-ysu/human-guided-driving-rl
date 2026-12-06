@@ -88,7 +88,7 @@ def scan_runs(root=ROOT/'results'):
             phase='completed'
         runs.append(dict(id=str(folder.resolve()),name=str(folder.relative_to(root)) if folder!=root else folder.name,
             directory=folder,config=config,history=history,validation=read_live_csv(folder/'validation.csv'),
-            step=max(step,int(monitor.get('step',0))),phase=phase,monitor=monitor,
+            step=max(step,int(monitor.get('step',0)),int(completion.get('steps',0))),phase=phase,monitor=monitor,
             evaluations=evaluations(folder),evaluation_errors=list((folder/'evaluations').glob('step_*/error.json'))))
     return runs
 
@@ -135,6 +135,8 @@ def build_replay(scene, items, vehicle_id):
         first=truth.iloc[0]
         initial=dict(step=0,time_ms=int(first.timestamp_ms),x=first.x,y=first.y,heading=first.psi_rad,
             speed=first.speed,displacement_error=0.,target_speed=np.nan,acceleration=0.,reward=0.)
+        if 'acceleration_command' in trace:
+            initial['acceleration_command']=np.nan  # No policy action has been applied at frame zero.
         frames = pd.concat([pd.DataFrame([initial]),trace],ignore_index=True)
         event=int(episode['steps']) if episode['result']=='collision' else None
         partner=collision_partner(scene,int(vehicle_id),trace.iloc[-1],first.length,first.width) if event else None

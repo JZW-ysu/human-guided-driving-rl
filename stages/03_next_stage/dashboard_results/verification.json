@@ -1,0 +1,70 @@
+{
+  "no_training": true,
+  "scene": "DR_CHN_Merging_ZS",
+  "checks": [
+    {
+      "model": "cql_seed0",
+      "split": "test",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": false,
+      "checkpoint_sha256": "022b3e51b53cb4341b1785c0f1a14c730221c7e80c4546ea06734707b45a9178"
+    },
+    {
+      "model": "cql_seed0",
+      "split": "validation",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": true,
+      "checkpoint_sha256": "022b3e51b53cb4341b1785c0f1a14c730221c7e80c4546ea06734707b45a9178"
+    },
+    {
+      "model": "cql_seed1",
+      "split": "test",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": false,
+      "checkpoint_sha256": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265"
+    },
+    {
+      "model": "cql_seed1",
+      "split": "validation",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": true,
+      "checkpoint_sha256": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265"
+    },
+    {
+      "model": "cql_seed2",
+      "split": "test",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": false,
+      "checkpoint_sha256": "2d22797f4db21ecb02cc6311dbe8b0a1031a66ca66203022ef87cffae38446dd"
+    },
+    {
+      "model": "cql_seed2",
+      "split": "validation",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": true,
+      "checkpoint_sha256": "2d22797f4db21ecb02cc6311dbe8b0a1031a66ca66203022ef87cffae38446dd"
+    },
+    {
+      "model": "initial_bc_seed0",
+      "split": "test",
+      "episodes": 103,
+      "outcomes_and_steps_match": true,
+      "validation_counts_match": false,
+      "checkpoint_sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70"
+    },
+    {
+      "model": "initial_bc_seed0",
+      "split": "validation",
+      "episodes": 103,
+      "outcomes_and_steps_match": false,
+      "validation_counts_match": true,
+      "checkpoint_sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70"
+    }
+  ]
+}

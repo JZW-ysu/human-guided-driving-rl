@@ -39,6 +39,9 @@ def main():
     v = sub.add_parser('verify', help='Verify published file hashes')
     v.add_argument('--with-data', action='store_true')
     sub.add_parser('infer', help='Verify 256 frozen continuous Actor outputs (no data download)')
+    dashboard = sub.add_parser('dashboard', help='View saved Stage 3 curves and vehicle replays (requires dashboard dependencies)')
+    dashboard.add_argument('--port', type=int, default=8501)
+    dashboard.add_argument('--headless', action='store_true')
     t = sub.add_parser('train', help='Reproduce the locked 16000-step CQL run; fixed BC initializer')
     t.add_argument('--seed', type=int, choices=[0, 1, 2], default=1)
     t.add_argument('--output', type=Path, required=True)
@@ -48,7 +51,10 @@ def main():
     e.add_argument('--split', choices=['validation', 'test', 'usa_ep0'], default='test')
     e.add_argument('--output', type=Path, required=True, help='New output prefix, without extension')
     a = p.parse_args()
-    if a.command == 'verify':
+    if a.command == 'dashboard':
+        run([ROOT.parent / '01_offline_baseline/run.py', 'dashboard', '--port', a.port,
+             *(['--headless'] if a.headless else [])])
+    elif a.command == 'verify':
         verify_records(json.loads((ROOT / 'manifest.json').read_text(encoding='utf-8'))['files'])
         if a.with_data:
             verify_records(json.loads((ROOT / 'assets.json').read_text(encoding='utf-8'))['files'])

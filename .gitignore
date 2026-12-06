@@ -24,6 +24,7 @@ stages/01_offline_baseline/report/
 *.npy
 *.npz
 *.csv.gz
+!stages/03_next_stage/dashboard_results/**/traces.csv.gz
 stages/01_offline_baseline/data/tracks/
 stages/01_offline_baseline/data/maps/
 
