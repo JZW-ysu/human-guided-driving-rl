@@ -27,3 +27,25 @@ jobs:
           python stages/01_offline_baseline/run.py check
       - name: Verify asset restoration and dashboard replay regressions
         run: python -m unittest discover -s tests -v
+
+  stage03:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Install locked CPU inference dependencies
+        run: |
+          python -m pip install torch==2.5.1 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install numpy==2.3.5 pandas==3.0.1
+      - name: Restore and verify Stage 3 assets
+        working-directory: stages/03_next_stage
+        run: |
+          python restore_assets.py
+          python run.py verify --with-data
+      - name: Check inference contract and locked training arguments
+        working-directory: stages/03_next_stage
+        run: |
+          python -m unittest discover -s tests -v
+          python run.py train --seed 1 --output outputs/ci-preview --print-only

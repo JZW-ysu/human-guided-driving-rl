@@ -1,5 +1,7 @@
 # 数据来源、范围与划分
 
+> 第三阶段已发布连续 CQL 与恢复数据：独立设置、运行步骤与结果见 [Stage 3](../stages/03_next_stage/README.md)。下文保留原阶段定义，不覆盖历史评估。
+
 固定来源为 [weiaiF/offlineRL-INTERACTION](https://github.com/weiaiF/offlineRL-INTERACTION/tree/9784f6d107994515cf2baca6a55c5999aaee8b7d)。这里的“完整”指此版本仓库公开的全部驾驶数据，不是整个 INTERACTION 官方数据库。
 
 ## 保存了什么

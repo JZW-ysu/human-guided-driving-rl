@@ -6,9 +6,9 @@
 [![Python 3.10](https://img.shields.io/badge/Python-3.10-blue)](stages/01_offline_baseline/requirements.txt)
 [![Stage 1](https://img.shields.io/badge/Stage%201-baseline%20recorded-orange)](docs/RESULTS.md)
 
-这里保存论文研究的分阶段工作。第一阶段以 [offlineRL-INTERACTION](https://github.com/weiaiF/offlineRL-INTERACTION) 为基础，整理了 **BC / CQL 的 Python 离线学习程序、公开数据、六个模型、评估记录和交互可视化**。第二阶段继续比较控制接口、CQL 更新和风险奖励，保留每轮模型选择依据与逐车结果。
+这里保存论文研究的分阶段工作。第一阶段以 [offlineRL-INTERACTION](https://github.com/weiaiF/offlineRL-INTERACTION) 为基础，整理了 **BC / CQL 的 Python 离线学习程序、公开数据、六个模型、评估记录和交互可视化**。第二阶段比较控制接口、CQL 更新和风险奖励；第三阶段加入局部车辆实体编码、固定回放数据和恢复监督，保留锁定模型与逐车结果。
 
-**当前没有实现人类反馈学习或在线持续学习。** 第一阶段完成的是可运行流程与基线记录；现有闭环驾驶表现较弱，CQL 尚未稳定收敛。这里没有宣称复现原论文的性能。
+**当前没有实现人类反馈学习或在线持续学习。** 第一阶段记录了低到达率与 CQL 不稳定问题；第三阶段闭环结果改善，但测试到达率和碰撞率仍未达到既定目标。这里没有宣称复现原论文的性能。
 
 ## 研究阶段
 
@@ -16,9 +16,17 @@
 |---|---|---|---|
 | 01 | BC/CQL 离线基线、数据审计、Python 回放评估、可视化 | 已有实验，固定保存 | [第一阶段](stages/01_offline_baseline/README.md) |
 | 02 | 控制接口、CQL 关键计算、风险奖励与多种子对照 | 实验记录与结果分析 | [第二阶段](stages/02_next_stage/README.md) |
-| 03 | 后续阶段，研究问题和方法待确定 | 预留，尚未实施 | [第三阶段](stages/03_next_stage/README.md) |
+| 03 | 连续加速度 CQL、车辆实体编码、固定回放与恢复标签 | 已有锁定模型、数据和测试证据 | [第三阶段](stages/03_next_stage/README.md) |
 
 阶段计划见 [ROADMAP](docs/ROADMAP.md)。后续改进使用新目录和新实验编号，保留本阶段的原始记录。
+
+## 最新：第三阶段
+
+固定 103 辆中国测试车，三种子平均 **到达 62.46%、碰撞 25.89%、超时 11.65%**。默认 seed 1 模型为 64/26/13 辆。恢复 BC 初始化自身到达率为 57.28%，因此不能把全部提升归于 CQL 更新。训练数据、控制、网络和预算同时变化，历史对比不是单项消融。
+
+第三阶段使用 **94 维局部观测 → 神经 Actor → 连续加速度 ±4 m/s²**，保留路径与横向跟踪。数据包含真实记录和预先冻结的模拟转移，另有仅用于 Actor 的恢复标签。查看 [第三阶段设计、完整运行步骤及限制](stages/03_next_stage/README.md)；固定大文件见 [第三阶段 Release](https://github.com/JZW-ysu/human-guided-driving-rl/releases/tag/stage-03-v0.1.0)。
+
+第三阶段需要单独环境，目前提供命令行训练、推理与评估；下方网页和快速使用命令仍针对第一阶段。
 
 ## 第一阶段结果
 
@@ -78,9 +86,9 @@ human-guided-driving-rl/
 ├── README.md                    研究首页
 ├── docs/                        运行、数据、结果、协议、阶段规划
 ├── stages/
-│   ├── 01_offline_baseline/      当前可运行工程
+│   ├── 01_offline_baseline/      原始基线与网页
 │   ├── 02_next_stage/           控制接口与离线策略对照
-│   └── 03_next_stage/           第三阶段预留
+│   └── 03_next_stage/           连续 CQL、恢复数据与锁定结果
 ├── scripts/                     数据模型恢复、仓库完整性检查
 ├── tests/                       发布包恢复的边界检查
 ├── .github/                     自动检查、Issue/PR 模板
@@ -97,4 +105,4 @@ human-guided-driving-rl/
 
 上游项目：[weiaiF/offlineRL-INTERACTION](https://github.com/weiaiF/offlineRL-INTERACTION)，对应论文 *Offline Reinforcement Learning for Autonomous Driving with Real World Driving Data*；本阶段固定上游提交 `9784f6d107994515cf2baca6a55c5999aaee8b7d`。
 
-本仓库是该研究计划的第一步工作记录，并非原论文作者的官方仓库。第三方代码、数据和地图的归属及许可范围见 [THIRD_PARTY.md](THIRD_PARTY.md)。
+本仓库是该研究计划的分阶段工作记录，并非原论文作者的官方仓库。第三方代码、数据和地图的归属及许可范围见 [THIRD_PARTY.md](THIRD_PARTY.md)。

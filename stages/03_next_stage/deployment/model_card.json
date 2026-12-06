@@ -1,0 +1,246 @@
+{
+  "algorithm": "Continuous CQL with explicitly configured behavior regularization",
+  "runtime": {
+    "training_source_sha256": "9a01c84e7a343025166e33ca11f09199395477b38074e94f4dc2ba8831e1b49b",
+    "inference_source_sha256": "808938523427b2040f03951f70406728a877d38152802127a2dc9baefa12a885",
+    "standalone_source_sha256": "ea9493d6002caf81b57d9e89d253b7febe5c82e869106236c1896c8471ade03a"
+  },
+  "source_model_sha256": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265",
+  "deployment_sha256": "8f1c606b59a1d8fc1dfb10de97ec6204bcc05951ed69845f4837c26ecb984242",
+  "selected_step": 6000,
+  "seed": 1,
+  "observation_schema": "ego4_neighbor10x9_real_v1",
+  "observation_dim": 94,
+  "action_unit": "m/s^2",
+  "action_bounds": [
+    -4,
+    4
+  ],
+  "execution": "a = 4 * tanh(neural_actor_mean(observation)); deterministic continuous floating point",
+  "rule_controller": false,
+  "deadline_feature": false,
+  "candidate_risk_feature": false,
+  "verification": {
+    "probes": 256,
+    "bit_identical_to_full_checkpoint": true,
+    "unique_actions": 256
+  },
+  "scope": "Longitudinal policy only; the original spatial route and lateral tracker remain in the replay environment.",
+  "configuration": {
+    "op": "train",
+    "output": "results\\dense_anchor6_s1",
+    "resume": false,
+    "data": "data\\recovery_rollouts_wide.npz",
+    "human_data": null,
+    "algo": "cql",
+    "seed": 1,
+    "steps": 16000,
+    "warmup": 5000,
+    "eval_every": 1000,
+    "batch": 128,
+    "width": 128,
+    "entity": true,
+    "attention": false,
+    "init_actor": "results\\recovery_bc_s0\\best.pt",
+    "freeze_warmup_actor": true,
+    "mask_acc": true,
+    "mask_critic_acc": false,
+    "weight": 0.05,
+    "entropy": 0.001,
+    "discount": 0.98,
+    "anchor": 6.0,
+    "anchor_reference": "labels",
+    "lr": 0.0001,
+    "actor_lr": 1e-05,
+    "bc_loss": "mse",
+    "bc_balanced": false,
+    "recovery_data": "data\\recovery_wide.npz",
+    "recovery_fraction": 0.5,
+    "proposals": 5,
+    "threads": 1,
+    "human_fraction": 0.5,
+    "speed_factor": 2.0,
+    "speed_target": 18.0,
+    "risk_factor": 1.0,
+    "risk_scope": "observed",
+    "headway_mode": "both",
+    "comfort_factor": 1.0,
+    "jerk_factor": 0.0,
+    "collision_factor": 5.0,
+    "reward_mode": "weighted",
+    "q_normalize": 2.5,
+    "dataset_sha256": "2802bfea4cdf6d0b814d911b34d4fdd0121ff6ac1b4950fba660de5d8cf1e0d6",
+    "human_data_file": "data/human_wide.npz",
+    "human_data_sha256": "e36cc8a65a4a8a5a1d0bb447363bddb0c6fbf688dffeb55d9c5636a3dc03a533",
+    "initial_actor_sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70",
+    "recovery_data_sha256": "f7c0f8fa076a6a83232e183a86490757297a18fb613ca26c58463ef70c1d7372",
+    "map_obs": false,
+    "wide_obs": true,
+    "motion_obs": false,
+    "pose_obs": false,
+    "yaw_obs": false,
+    "observation_dim": 94,
+    "observation_schema": "ego4_neighbor10x9_real_v1",
+    "bc_action_bin_edges": [
+      -1.0,
+      -0.800000011920929,
+      -0.6000000238418579,
+      -0.3999999761581421,
+      -0.19999998807907104,
+      0.0,
+      0.19999998807907104,
+      0.3999999761581421,
+      0.6000000238418579,
+      0.800000011920929,
+      1.0
+    ],
+    "bc_action_bin_weights": null
+  },
+  "observation_contract": {
+    "dtype": "float32",
+    "shape": "(94,) or (batch,94)",
+    "index_base": 0,
+    "ego": [
+      {
+        "index": 0,
+        "expression": "speed_mps / 20",
+        "meaning": "current ego speed"
+      },
+      {
+        "index": 1,
+        "expression": "(speed_mps - previous_speed_mps) / 0.4",
+        "meaning": "previous 0.1-second acceleration divided by 4; masked inside deployed Actor"
+      },
+      {
+        "index": 2,
+        "expression": "ego_length_m / 5",
+        "meaning": "ego length"
+      },
+      {
+        "index": 3,
+        "expression": "ego_width_m / 2",
+        "meaning": "ego width"
+      }
+    ],
+    "neighbors": {
+      "count": 10,
+      "block_start": "4 + 9*j, j=0..9",
+      "radius_m": 80,
+      "forward_condition_m": "> -40",
+      "selection": "nearest current Euclidean distance; stable tie order",
+      "padding": "entire absent 9-field block is zero",
+      "fields": [
+        {
+          "offset": 0,
+          "expression": "length_m / 5",
+          "meaning": "neighbor length"
+        },
+        {
+          "offset": 1,
+          "expression": "width_m / 2",
+          "meaning": "neighbor width"
+        },
+        {
+          "offset": 2,
+          "expression": "left_m / 30",
+          "meaning": "relative position, left positive"
+        },
+        {
+          "offset": 3,
+          "expression": "forward_m / 30",
+          "meaning": "relative position, forward positive"
+        },
+        {
+          "offset": 4,
+          "expression": "(neighbor_speed_mps * cos(relative_heading) - ego_speed_mps) / 20",
+          "meaning": "relative forward velocity"
+        },
+        {
+          "offset": 5,
+          "expression": "neighbor_speed_mps * sin(relative_heading) / 20",
+          "meaning": "neighbor lateral velocity in ego frame"
+        },
+        {
+          "offset": 6,
+          "expression": "cos(relative_heading)",
+          "meaning": "current relative heading cosine"
+        },
+        {
+          "offset": 7,
+          "expression": "sin(relative_heading)",
+          "meaning": "current relative heading sine"
+        },
+        {
+          "offset": 8,
+          "expression": "valid_mask",
+          "meaning": "1 for a real neighbor, 0 for padding"
+        }
+      ]
+    },
+    "normalization": "Physical scaling above is required; learned center/scale are already in the weights. Do not normalize twice.",
+    "prohibited_inputs": [
+      "record deadline",
+      "route progress",
+      "remaining goal distance",
+      "candidate risk",
+      "future neighbor state"
+    ]
+  },
+  "observed_performance": {
+    "test_n": 103,
+    "representative": {
+      "success": {
+        "count": 64,
+        "n": 103,
+        "rate": 0.6213592233009708,
+        "wilson95": [
+          0.524918720000224,
+          0.7090728435365118
+        ]
+      },
+      "collision": {
+        "count": 26,
+        "n": 103,
+        "rate": 0.2524271844660194,
+        "wilson95": [
+          0.1784782880139104,
+          0.34417892237114844
+        ]
+      },
+      "timeout": {
+        "count": 13,
+        "n": 103,
+        "rate": 0.1262135922330097,
+        "wilson95": [
+          0.07526477887967384,
+          0.20404120542717966
+        ]
+      }
+    },
+    "cql_three_seed": {
+      "split": "test",
+      "family": "cql",
+      "seeds": 3,
+      "episodes_per_seed": 103,
+      "all_seeds_feasible": false,
+      "success_rate_mean": 0.6245954692556633,
+      "success_rate_sd": 0.005605342419316817,
+      "collision_rate_mean": 0.2588996763754045,
+      "collision_rate_sd": 0.011210684838633505,
+      "timeout_rate_mean": 0.11650485436893204,
+      "timeout_rate_sd": 0.009708737864077673,
+      "mean_abs_jerk_mps3_mean": 0.41916628218726254,
+      "mean_abs_jerk_mps3_sd": 0.0025883418153780672,
+      "mean_abs_actual_acc_mps2_mean": 0.3329134102657451,
+      "mean_abs_actual_acc_mps2_sd": 0.001187932228738854,
+      "mean_abs_actual_jerk_mps3_mean": 0.4191662821872626,
+      "mean_abs_actual_jerk_mps3_sd": 0.0025883418153780447,
+      "mean_speed_mps_mean": 11.504404272251536,
+      "mean_speed_mps_sd": 0.007893846384568292,
+      "mean_rates_feasible": false
+    },
+    "requirements_met": false,
+    "interpretation": "Improved over the original pipeline, but success and collision requirements are not met.",
+    "no_post_test_tuning": true
+  }
+}

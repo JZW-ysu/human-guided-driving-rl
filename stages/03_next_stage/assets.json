@@ -1,0 +1,196 @@
+{
+  "repository": "JZW-ysu/human-guided-driving-rl",
+  "release": "stage-03-v0.1.0",
+  "archive_name": "stage-03-assets.zip",
+  "url": "https://github.com/JZW-ysu/human-guided-driving-rl/releases/download/stage-03-v0.1.0/stage-03-assets.zip",
+  "archive_sha256": "ded709868770c706b089955bddb4cad10e82022d2bd448044ba62d4df199067f",
+  "files": [
+    {
+      "path": "deployment/continuous_cql_actor.pt",
+      "bytes": 130710,
+      "sha256": "8f1c606b59a1d8fc1dfb10de97ec6204bcc05951ed69845f4837c26ecb984242",
+      "archive_member": "stage-03/deployment/continuous_cql_actor.pt"
+    },
+    {
+      "path": "deployment/inference_verification.npz",
+      "bytes": 70156,
+      "sha256": "071a971c87bac3eac5e1621ec5994cc7c752982b00c14ffa33d423e1b12fb73e",
+      "archive_member": "stage-03/deployment/inference_verification.npz"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/cql_seed0.pt",
+      "bytes": 1929541,
+      "sha256": "022b3e51b53cb4341b1785c0f1a14c730221c7e80c4546ea06734707b45a9178",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/results/final_selection/models/cql_seed0.pt"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/cql_seed1.pt",
+      "bytes": 1929541,
+      "sha256": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/results/final_selection/models/cql_seed1.pt"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/cql_seed2.pt",
+      "bytes": 1929541,
+      "sha256": "2d22797f4db21ecb02cc6311dbe8b0a1031a66ca66203022ef87cffae38446dd",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/results/final_selection/models/cql_seed2.pt"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/initial_bc_seed0.pt",
+      "bytes": 1155792,
+      "sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/results/final_selection/models/initial_bc_seed0.pt"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/recovery_bc_s0/best.pt",
+      "bytes": 1155792,
+      "sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/results/recovery_bc_s0/best.pt"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/wide_bc_s0/best.pt",
+      "bytes": 1154896,
+      "sha256": "1f45571e8a23700664459fd3b1e1232213860868eae8c85605b11b09cb03d584",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/results/wide_bc_s0/best.pt"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/action.npy",
+      "bytes": 866616,
+      "sha256": "46394865c731182e27f0429fc9539cb91d30b007829a26bd04f1f17486854ed7",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/buffer/action.npy"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/next_state.npy",
+      "bytes": 42458040,
+      "sha256": "e892031b1238fdebf23d22d39cd523ca42d11e1378420a40ad2dd6dcb7450639",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/buffer/next_state.npy"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/not_done.npy",
+      "bytes": 866616,
+      "sha256": "a95bde6cdcc19f805dc37fff02ee1e41eb99e473d4bc938d2fd1c95d74bdf125",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/buffer/not_done.npy"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/ptr.npy",
+      "bytes": 136,
+      "sha256": "867f503d3215fde7cde441e502ae50aa8666855541d12f7fe9611319a618b982",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/buffer/ptr.npy"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/reward.npy",
+      "bytes": 866616,
+      "sha256": "257420b7dbee8a0ba6e5850ccac8930ca2401aede9243ef14c5050c9d05ec2e8",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/buffer/reward.npy"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/state.npy",
+      "bytes": 42458040,
+      "sha256": "e4d4827552da09d8edf64dc91de34f4d789cc68829da4ad474ba27ac43688ee1",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/buffer/state.npy"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_CHN_Merging_ZS.osm",
+      "bytes": 47360,
+      "sha256": "a4705887d4ba4cd9027ec9695f1762fd8f20fb20f677593f9b0004b9f7d677f4",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_CHN_Merging_ZS.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_CHN_Roundabout_LN.osm",
+      "bytes": 116367,
+      "sha256": "5f2311445b38fc9198e507bb462b4261e555377fe591f3079214a3f22fe324cb",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_CHN_Roundabout_LN.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_EP0.osm",
+      "bytes": 91064,
+      "sha256": "9d58c0ff29dd85a8ace3c0a37cad578a321e98c2fcda21690404dfbee13cdc28",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_EP0.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_EP1.osm",
+      "bytes": 123704,
+      "sha256": "47ac6cad328c80cadde4d606c44b998c93f91cc4a3b5af612ca97d5576f11474",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_EP1.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_GL.osm",
+      "bytes": 129517,
+      "sha256": "96d9b096e70bab53f5b55e167dfcaaf6fdd9b68adb4ddb5c25cef38cbcf24db0",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_GL.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_MA.osm",
+      "bytes": 125477,
+      "sha256": "bca3bc89c6511fe326987c0b45415a34b2622d0a204757e88f15919bc0b20502",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Intersection_MA.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Roundabout_EP.osm",
+      "bytes": 113402,
+      "sha256": "64d9bbefd257ad073340b16b8e618bfe126f83b819bf3a0401a2105343e6a4de",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Roundabout_EP.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Roundabout_FT.osm",
+      "bytes": 127310,
+      "sha256": "b899bc133d429a6919c15aff41f7dc6e258aa4c487f8f82940d4eb82cac4e84b",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Roundabout_FT.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/maps/DR_USA_Roundabout_SR.osm",
+      "bytes": 67195,
+      "sha256": "8288235930d98a10e6abd0b63f189d5e929bc6a7ed3cb6b497f630b99eec09c4",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/maps/DR_USA_Roundabout_SR.osm"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/processed/splits.npz",
+      "bytes": 167091,
+      "sha256": "dbb86f0f8d309aa29367b7ae690da532ad8dc0c99f964e10a8f232355f89981e",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/processed/splits.npz"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/tracks/DR_CHN_Merging_ZS/vehicle_tracks_000.csv",
+      "bytes": 7163748,
+      "sha256": "aba2f2828aa0b0076e3e3d64e4246e707935cec0940ff742bc95be9247e223f8",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/tracks/DR_CHN_Merging_ZS/vehicle_tracks_000.csv"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/tracks/DR_CHN_Merging_ZS_original/vehicle_tracks_000.csv",
+      "bytes": 7485184,
+      "sha256": "bee957ff558d731b34bc627ae4b6c561918854f9b9bf3a70cae773639b5eb0a4",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/tracks/DR_CHN_Merging_ZS_original/vehicle_tracks_000.csv"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/tracks/DR_USA_Intersection_EP0/vehicle_tracks_000.csv",
+      "bytes": 896841,
+      "sha256": "b9e9cb74659bf7db44a6d92f14b90b523acfe66f91c6223097d1c4f6aa433107",
+      "archive_member": "stage-03/runtime/stages/01_offline_baseline/data/tracks/DR_USA_Intersection_EP0/vehicle_tracks_000.csv"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/human.npz",
+      "bytes": 17035402,
+      "sha256": "0500e989b4ff479f35e8c766829feeece14834fd94b0a603d0202f3a88ae7281",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/data/human.npz"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/human_wide.npz",
+      "bytes": 32713730,
+      "sha256": "e36cc8a65a4a8a5a1d0bb447363bddb0c6fbf688dffeb55d9c5636a3dc03a533",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/data/human_wide.npz"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/recovery_rollouts_wide.npz",
+      "bytes": 129902935,
+      "sha256": "2802bfea4cdf6d0b814d911b34d4fdd0121ff6ac1b4950fba660de5d8cf1e0d6",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/data/recovery_rollouts_wide.npz"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/recovery_wide.npz",
+      "bytes": 21481905,
+      "sha256": "f7c0f8fa076a6a83232e183a86490757297a18fb613ca26c58463ef70c1d7372",
+      "archive_member": "stage-03/runtime/stages/05_pure_cql/data/recovery_wide.npz"
+    }
+  ],
+  "archive_bytes": 251726045
+}

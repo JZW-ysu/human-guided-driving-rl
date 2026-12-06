@@ -1,0 +1,190 @@
+{
+  "origin_archive_sha256": "a9246c4c9e22c56e6b181f425a290bca12ac40604b47c1e59d27ac364182452d",
+  "origin_release_id": "final-cql-v1.0.0-complete",
+  "publication_stage": "03",
+  "upstream_commit": "9784f6d107994515cf2baca6a55c5999aaee8b7d",
+  "algorithm_or_model_changes_for_publication": false,
+  "runtime_directory_note": "05_pure_cql is the frozen source-module identifier inside Stage 3.",
+  "source_files": [
+    {
+      "path": "deployment/continuous_cql_actor.pt",
+      "sha256": "8f1c606b59a1d8fc1dfb10de97ec6204bcc05951ed69845f4837c26ecb984242"
+    },
+    {
+      "path": "deployment/continuous_policy.py",
+      "sha256": "ea9493d6002caf81b57d9e89d253b7febe5c82e869106236c1896c8471ade03a"
+    },
+    {
+      "path": "deployment/inference_verification.npz",
+      "sha256": "071a971c87bac3eac5e1621ec5994cc7c752982b00c14ffa33d423e1b12fb73e"
+    },
+    {
+      "path": "run.py",
+      "sha256": "83beb0bf00c23258f1ba0c14689a0159fa628f90a0772a4c1729df7c437dde5a"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/__init__.py",
+      "sha256": "cb2aebe14c81178f5a4fa2f234d238fde40c39716b7e26a43852beea45bc1753"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/algorithms.py",
+      "sha256": "e90ec5c97cb8655e8d6d0a98a1130db22007591a5a9e3995ba518d82d6158de5"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/checkpoint_evaluation.py",
+      "sha256": "b76565fc539e1588b8da2722b74f307cdfa75aa9f57d89f474c5c2eb454d756a"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/dashboard_charts.py",
+      "sha256": "3e50b7d27b91e9e7d0d371f25a3a3bfddb24eb5a8a40d330c5ecbc51fb59dbe0"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/dashboard_data.py",
+      "sha256": "b1202c191870acfd8586a0ebd9fa18d03be630b18cb6df473d57c1d07136c61f"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/data.py",
+      "sha256": "168d492192f068d7c01a92f6eade542ccabf394e39080e079ea161bc14229e33"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/evaluation.py",
+      "sha256": "edd49f2bd5badba92cba4c09972b4d05c45895db4b4156cf2f7f65d6b74c4054"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/experiment.py",
+      "sha256": "b5341740a41729f0de9019e35bfdff9136ffeb0372d63d40f4cb0b6292c78c48"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/monitoring.py",
+      "sha256": "b86edaf4e7f899130497d3b976f769843867327a3521bde5dece01d7f6730cf4"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/src/simulator.py",
+      "sha256": "ea509c6039b5b3bcd39c25be83dbdc3a6ec4c6da4c36cebc32f27debea3291e4"
+    },
+    {
+      "path": "runtime/stages/02_next_stage/experiment.py",
+      "sha256": "06ba1909ed91f39bfd3a95258ca836f6d2a577bea70996673a2001915781253a"
+    },
+    {
+      "path": "runtime/stages/02_next_stage/safety_reward.py",
+      "sha256": "108678bbb18220f998bf713c82bd0b1b8bd2c50f484bf51199338fda595c0540"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/behavior_rollouts.py",
+      "sha256": "19dcfeedc6e02fa76330a3ea278c9004d06e6b2d0256d3fcf64007a858d65d65"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/evaluate_locked.py",
+      "sha256": "64f73526885a48c33b84f84eef5a0c70b9aa5d816adcc29d22d2d3f14f66a6ee"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/inference.py",
+      "sha256": "d8613faa04f56668f9f6717699b44677e27e00b9afc44cfb4382001950cc7f84"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/partition_validation.py",
+      "sha256": "d09e595394a6734f45ce5bdd817a2778561b68daa1a8e48a294f6a5a1284f3df"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/recovery_labels.py",
+      "sha256": "7366287f0d5ed037ecfa88ed951c51b2d35310b2e3fa5068526f57b93916ebe3"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/reproduce_selected.py",
+      "sha256": "7a3b7e0e7ff3fa2d24637f1c1c2f1fd4ca5f954a1afa0644a1e6af3d5f44d18b"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/cql_seed0.pt",
+      "sha256": "022b3e51b53cb4341b1785c0f1a14c730221c7e80c4546ea06734707b45a9178"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/cql_seed1.pt",
+      "sha256": "28ba90f967dd3e0770b9c62830552e3ef925860fca36e5327ec47c10512e7265"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/cql_seed2.pt",
+      "sha256": "2d22797f4db21ecb02cc6311dbe8b0a1031a66ca66203022ef87cffae38446dd"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/final_selection/models/initial_bc_seed0.pt",
+      "sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/recovery_bc_s0/best.pt",
+      "sha256": "c0d5e58f66e9a1ec56397e1d1aa937c358c4d54378d526e5eb34b5876e0bea70"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/results/wide_bc_s0/best.pt",
+      "sha256": "1f45571e8a23700664459fd3b1e1232213860868eae8c85605b11b09cb03d584"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/risk_observation.py",
+      "sha256": "63449e532d1c7ddaeec0bf9b9226d79acfb8fd340d1bcd277d394b3c79883a06"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/setup_data.py",
+      "sha256": "9369f0cc8625ce8b71ff317f70d8594288d72e0d39f8e2e4c525c2801b5b6eb3"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/trace_policy.py",
+      "sha256": "de45e8a5f865ed3e8aae98198bdd3c6d16d5ea5fdd71c7d2a3618b37c6c82f39"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/train.py",
+      "sha256": "d28c07ea6f39534ee84b24d9c89b68228fe155c47effc8d6655f2c6e8f2a132e"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/wide_observation.py",
+      "sha256": "ca61b0db105ca3cee177717bd7fb688e17a58687139924782b1faa57132dc73d"
+    },
+    {
+      "path": "tests/test_release.py",
+      "sha256": "2cadfe943970dc0644d539c212df362c9775c5bf1814e24c947fd905b60ce025"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/action.npy",
+      "sha256": "46394865c731182e27f0429fc9539cb91d30b007829a26bd04f1f17486854ed7"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/next_state.npy",
+      "sha256": "e892031b1238fdebf23d22d39cd523ca42d11e1378420a40ad2dd6dcb7450639"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/not_done.npy",
+      "sha256": "a95bde6cdcc19f805dc37fff02ee1e41eb99e473d4bc938d2fd1c95d74bdf125"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/ptr.npy",
+      "sha256": "867f503d3215fde7cde441e502ae50aa8666855541d12f7fe9611319a618b982"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/reward.npy",
+      "sha256": "257420b7dbee8a0ba6e5850ccac8930ca2401aede9243ef14c5050c9d05ec2e8"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/buffer/state.npy",
+      "sha256": "e4d4827552da09d8edf64dc91de34f4d789cc68829da4ad474ba27ac43688ee1"
+    },
+    {
+      "path": "runtime/stages/01_offline_baseline/data/processed/splits.npz",
+      "sha256": "dbb86f0f8d309aa29367b7ae690da532ad8dc0c99f964e10a8f232355f89981e"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/human.npz",
+      "sha256": "0500e989b4ff479f35e8c766829feeece14834fd94b0a603d0202f3a88ae7281"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/human_wide.npz",
+      "sha256": "e36cc8a65a4a8a5a1d0bb447363bddb0c6fbf688dffeb55d9c5636a3dc03a533"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/recovery_rollouts_wide.npz",
+      "sha256": "2802bfea4cdf6d0b814d911b34d4fdd0121ff6ac1b4950fba660de5d8cf1e0d6"
+    },
+    {
+      "path": "runtime/stages/05_pure_cql/data/recovery_wide.npz",
+      "sha256": "f7c0f8fa076a6a83232e183a86490757297a18fb613ca26c58463ef70c1d7372"
+    }
+  ]
+}

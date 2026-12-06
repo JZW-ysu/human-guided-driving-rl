@@ -1,0 +1,31 @@
+{
+  "record_type": "derived_identical_trajectory",
+  "seed": 1,
+  "source_runs": [
+    "early_anchor6_s1",
+    "refined_anchor6_s1"
+  ],
+  "common_boundary_step": 10000,
+  "final_step": 16000,
+  "bit_identical_fields": [
+    "actor",
+    "critics",
+    "target",
+    "actor_optimizer",
+    "critic_optimizer",
+    "rng_state"
+  ],
+  "selected_source_run": "early_anchor6_s1",
+  "selected_step": 6000,
+  "selected_source_checkpoint_sha256": "72d2e1b155cf2f496a3af9833067b104777b6fcf1fdc5f8c9df1e55eebc3ab9a",
+  "source_checkpoint_sha256": {
+    "early_anchor6_s1/last.pt": "378046e308d1f8829d0a379241c7931fe3b0402208b7be985529a4d8e37d2c11",
+    "refined_anchor6_s1/origin.pt": "c0b4907118bb2c1e8b8022f7bb4b2545d9ff70c6b30030dd3f67ac73087b55c8",
+    "refined_anchor6_s1/last.pt": "a0029d1365b7b0958cc109640235909409f2a4d0c5686703555aab0c40c27d8a"
+  },
+  "tensor_averaging": false,
+  "learning_changed": false,
+  "extra_independent_seed": false,
+  "elapsed_note": "Sum of the two gradient-loop segments; not a hardware-efficiency comparison",
+  "reproduction": "Fresh train.py run, same seed and fixed initializer/data, 16000 updates and eval_every=1000"
+}

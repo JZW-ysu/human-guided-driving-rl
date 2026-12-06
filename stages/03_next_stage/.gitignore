@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+outputs/
+.cache/
+runtime/stages/01_offline_baseline/data/tracks/
+runtime/stages/01_offline_baseline/data/maps/
+*.pt
+*.npy
+*.npz

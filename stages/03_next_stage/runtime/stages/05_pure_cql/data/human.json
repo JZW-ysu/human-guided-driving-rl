@@ -1,0 +1,20 @@
+{
+  "rows": 75764,
+  "vehicles": 478,
+  "source": "recorded human trajectories only",
+  "action_range": [
+    -3.613715171813965,
+    1.880983829498291
+  ],
+  "split_seed": 42,
+  "collision_labels": "unavailable",
+  "bootstrap": "all real recording ends are censored",
+  "reward_weights": [
+    0.2,
+    -0.8,
+    -0.3,
+    -0.04,
+    -0.025,
+    -12
+  ]
+}

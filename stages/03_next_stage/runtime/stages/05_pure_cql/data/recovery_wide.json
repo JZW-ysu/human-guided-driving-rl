@@ -1,0 +1,21 @@
+{
+  "rows": 132157,
+  "rejected": 1215,
+  "seed": 20261203,
+  "horizon_steps": 20,
+  "horizon_seconds": 2.0,
+  "position_shift_m": [
+    -1,
+    1
+  ],
+  "speed_shift_mps": [
+    -0.5,
+    0.5
+  ],
+  "labels": "initial acceleration of cubic Hermite connection to training log at +2 seconds",
+  "use": "actor supervision only; NEVER a Bellman or CQL transition",
+  "future_input": false,
+  "pose": false,
+  "schema": "ego4_neighbor10x9_real_v1",
+  "dataset_sha256": "f7c0f8fa076a6a83232e183a86490757297a18fb613ca26c58463ef70c1d7372"
+}
